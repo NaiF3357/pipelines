@@ -2,522 +2,583 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>خريطة مخاطر خطوط النفط</title>
-<meta name="claude:search" content="موقع تفاعلي يعرض فحص المخاطر الطبيعية على خطي نفط بريين في المملكة: شرق-غرب وشيبة-بقيق، مقسمين إلى 185 قطاعاً ملونة حسب درجة الخطر فوق صور أقمار صناعية. قصة تنزل فيها الكاميرا ثلاثية الأبعاد من فوق الجزيرة العربية، ويرتسم الخطان مع النزول، ثم تميل وتلف إلى الدهناء والحجاز وشيبة والسبخات والأماكن الآمنة، وبعدها خريطة تضغط فيها على أي قطاع. تشبه قصص الخرائط في ناشيونال جيوغرافيك ورويترز والجزيرة.">
-<meta name="theme-color" content="#0e1318">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حيث يمرّ الأنبوب</title>
+<meta name="description" content="قصة تفاعلية عن المخاطر الطبيعية على خطي أنابيب شرق–غرب وشيبة–بقيق في السعودية. نايف فوزان الشريف، نظم المعلومات الجغرافية.">
+<meta name="claude:search" content="قصة تفاعلية بالتمرير عن المخاطر الطبيعية على خطي أنابيب في السعودية: شرق–غرب وشيبة–بقيق. تطير الكاميرا من خريطة المملكة عبر الغيوم إلى خمس محطات بتضاريس حقيقية ثلاثية الأبعاد: الدهناء، ورمال شيبة، ووادٍ كبير يقطع الخط، ومنحدرات الحجاز، والسبخات. ثم خريطة الخطر النهائية والأولويات والتوصيات. على طريقة قصص ناشونال جيوغرافيك.">
+<meta property="og:title" content="حيث يمرّ الأنبوب">
+<meta property="og:description" content="قصة تفاعلية عن المخاطر الطبيعية على خطي أنابيب في السعودية. نايف فوزان الشريف.">
+<meta property="og:image" content="https://naif3357.github.io/pipelines/share.jpg">
+<meta property="og:url" content="https://naif3357.github.io/pipelines/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.27/dist/lenis.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;800;900&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0e1318;--bg2:#121a21;--panel:#18212a;--line:#2b3742;--ink:#f3eee4;--mut:#b4bcc4;--dim:#87919b;--sand:#e9d3a6;--org:#e0782e;--fl:#3d8fd6;--ease:cubic-bezier(0.23,1,0.32,1);--disp:"Alexandria","IBM Plex Sans Arabic",Tahoma,sans-serif}
-:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--ink:#f6f0e4;--muted:#c3c6c4;--night:#060e17;--gold:#ecc27c;--burnt:#d9592f;--water:#6cc4ee;--green:#9fd08a;
+  --vh:#d2352b;--h:#ee8449;--m:#f0c75e;--l:#6fb27a}
 *{box-sizing:border-box;min-width:0}
-html,body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;overflow-x:clip}
-::selection{background:var(--org);color:#fff}
-h1,h2,h3{font-family:var(--disp);margin:0;line-height:1.12;font-weight:700;text-wrap:balance}
-p{margin:0;max-width:66ch}
-.wrap{max-width:1280px;margin-inline:auto;padding-inline:max(4vw,16px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:10px;font-weight:600;font-size:16px;line-height:1;font-family:inherit;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform 160ms var(--ease),background-color 200ms ease,border-color 200ms ease}
-.btn:active{transform:scale(0.97)}
-.btn.pri{background:var(--org);color:#1a1006}
-.btn.sec{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(14,19,24,.35)}
-@media (hover:hover) and (pointer:fine){.btn.pri:hover{background:#ec8a44}.btn.sec:hover{border-color:#fff}}
-:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
-.w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-block:0.07em;margin-block:-0.07em}.w>span{display:inline-block}
+html,body{margin:0;background:var(--night);color:var(--ink);overflow-x:clip}
+body{font:18px/1.8 "Noto Naskh Arabic","Traditional Arabic",serif}
+h1,h2,h3,.big,.k,.lab,.kufi{font-family:"Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-
 <style>
-.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
-.hero .bgimg{position:absolute;inset:0;background:#3a2a1c url(hero.jpg) center/cover no-repeat;z-index:-2}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(270deg,rgba(14,19,24,.92) 0%,rgba(14,19,24,.7) 38%,rgba(14,19,24,.15) 75%),linear-gradient(0deg,rgba(14,19,24,.9),rgba(14,19,24,0) 35%)}
-.hero .top{padding-block:22px;font-family:var(--disp);font-weight:500;color:var(--sand);font-size:15px}
-.hero .body{flex:1;display:flex;align-items:center;padding-block:40px 90px}
-.hero h1{font-size:clamp(34px,5.4vw,68px);max-width:15ch;color:#fff}
-.hero .lead{margin-top:22px;font-size:clamp(17px,1.6vw,20px);color:#dfe4e8;max-width:48ch}
-.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.cue{position:absolute;bottom:26px;left:50%;width:26px;height:42px;margin-left:-13px;border:1.5px solid rgba(255,255,255,.55);border-radius:14px}
-.cue span{position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:#fff;animation:cue 1.8s cubic-bezier(0.77,0,0.175,1) infinite}
-@keyframes cue{0%{transform:translateY(0);opacity:1}70%{transform:translateY(14px);opacity:0}100%{opacity:0}}
+/* fixed stage */
+#sky,#gl,#veil,#clouds,#labels,#shade{position:fixed;inset:0}
+#sky{z-index:0}
+#gl{z-index:1;width:100%;height:100%;display:block}
+#shade{z-index:2;pointer-events:none;background:linear-gradient(270deg,rgba(6,12,18,.88),rgba(6,12,18,.6) 30%,rgba(6,12,18,0) 62%);opacity:0}
+#veil{z-index:3;pointer-events:none;opacity:0}
+#dusk{position:fixed;inset:0;z-index:4;pointer-events:none;opacity:0;background:radial-gradient(ellipse at center,rgba(8,22,36,.84),rgba(8,22,36,.6))}
+#clouds{z-index:4;pointer-events:none;overflow:hidden}
+#clouds img{position:absolute;left:0;top:0;width:max(150vw,185vh);max-width:none;will-change:transform,opacity}
+#labels{z-index:2;pointer-events:none;overflow:hidden}
+.lab{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;font-weight:500;color:#fff;text-shadow:0 1px 5px #000d,0 0 2px #000;opacity:0;transition:opacity .45s;padding-bottom:12px}
+.lab.on{opacity:1}
+.lab b{font-weight:800;font-size:15px}
+.lab::after{content:"";position:absolute;left:50%;bottom:0;width:1px;height:10px;background:#fff}
+.lab.city{padding-bottom:0;font-weight:400;opacity:0}.lab.city.on{opacity:.92}
+.lab.city::after{display:none}
+#prog{position:fixed;left:20px;top:50%;transform:translateY(-50%);z-index:6;display:flex;flex-direction:column;gap:9px;align-items:center}
+#prog i{width:5px;height:5px;border-radius:50%;background:#ffffff66;transition:transform .4s,background-color .4s}
+#prog i.on{background:#fff;transform:scale(1.9)}
+#loader{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:var(--night);transition:opacity .9s;text-align:center}
+#loader b{display:block;font:900 clamp(60px,12vw,110px)/1 "Noto Kufi Arabic",sans-serif;font-variant-numeric:tabular-nums}
+#loader p{margin:10px 0 0;color:var(--muted);font-size:15px}
+/* story */
+#story{position:relative;z-index:5}
+section{min-height:135vh;display:flex;align-items:center;padding:0 7vw}
+section.tall{min-height:210vh}
+section.c{justify-content:center;text-align:center}
+.glass{width:min(420px,100%);background:rgba(9,15,20,.74);padding:26px 28px 24px;border-radius:4px}
+.bare{width:min(520px,100%);text-shadow:0 2px 16px #000c,0 0 3px #0008}
+.k{font-size:14px;font-weight:500;color:var(--gold);margin:0 0 8px}
+.big{display:block;font-size:clamp(60px,8.6vw,110px);line-height:1.02;font-weight:900;margin:0 0 12px}
+.big bdi{direction:ltr;unicode-bidi:isolate;font-variant-numeric:lining-nums}
+.big small{font-size:.27em;font-weight:500;margin-inline-start:10px;white-space:nowrap}
+.glass p,.bare p{margin:0 0 8px}
+.note{font-size:14.5px;line-height:1.75;color:var(--muted);margin-top:12px!important}
+.glass .note{border-top:1px solid #ffffff24;padding-top:10px}
+h1{font-size:clamp(44px,8.4vw,110px);line-height:1.12;font-weight:900;margin:0 0 20px;text-shadow:0 4px 34px #0009;text-wrap:balance}
+h2.ch{font-size:clamp(40px,7.4vw,96px);line-height:1.15;font-weight:900;margin:0;text-shadow:0 4px 34px #000b;text-wrap:balance}
+.sub{font-size:20px;max-width:620px;margin:0 auto;text-shadow:0 2px 14px #000b}
+.intro{font-size:clamp(21px,2.4vw,27px);max-width:620px;margin:0 auto 14px;color:#d5dce0;line-height:1.75}
+.hint{font:500 13px "Noto Kufi Arabic",sans-serif;color:#9fb0bc;margin-top:48px}
+.hint::after{content:"";display:block;width:1px;height:46px;background:linear-gradient(#9fb0bc,transparent);margin:12px auto 0}
+.w3{display:grid;gap:16px;margin:4px 0 6px}
+.w3 div{display:grid;grid-template-columns:4.4em 1fr;align-items:baseline;gap:14px}
+.w3 b{font:900 44px/1 "Noto Kufi Arabic",sans-serif;direction:ltr;text-align:right}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14.5px;margin-top:10px}
+.leg span::before{content:"";display:inline-block;width:16px;height:5px;border-radius:2px;margin-inline-end:7px;vertical-align:3px;background:var(--c)}
+.prio{list-style:none;margin:0;padding:0;counter-reset:p}
+.prio li{counter-increment:p;display:grid;grid-template-columns:1.3em 1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid #ffffff1f;align-items:baseline}
+.prio li::before{content:counter(p);font:900 19px "Noto Kufi Arabic",sans-serif;color:var(--gold)}
+.prio span{color:var(--muted);font-size:15px}
+.wide{width:min(1120px,100%)}
+.wide .head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 30px;margin-bottom:10px}
+.sum{margin:0}.sum b{font:900 40px/1 "Noto Kufi Arabic",sans-serif;margin-inline-end:6px}
+section.pin{align-items:flex-start;min-height:260vh;justify-content:center}
+.pin .wide{position:sticky;top:var(--ptop,40vh)}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;margin-top:12px;min-height:44px}
+.row button{font:500 14px "Noto Kufi Arabic",sans-serif;color:var(--ink);background:#ffffff1c;border:0;border-radius:4px;min-height:44px;padding:6px 16px;margin-inline-start:8px;cursor:pointer;transition:background-color .2s,transform .16s}
+.row button:hover{background:#ffffff33}.row button:active{transform:scale(.97)}.row button[hidden]{display:none}
+.bandbox{background:rgba(9,15,20,.8);border-radius:4px;padding:20px 22px}
+.band+.band{margin-top:18px}
+.band .ends{display:flex;justify-content:space-between;font-size:14.5px;color:var(--muted);margin-bottom:5px}
+.band .ends b{color:var(--ink);font-weight:600}
+.cells i:hover{filter:brightness(1.25)}
+.cells{display:flex;height:38px;gap:1px;cursor:pointer;touch-action:pan-y}
+.cells i{flex:var(--w) 1 0;background:var(--c)}
+.cells i.on{outline:2px solid #fff;outline-offset:1px;position:relative;z-index:1}
+#pick{margin:0;font-size:16.5px;flex:1 1 320px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px 56px;width:min(1040px,100%);text-align:right}
+.two h2{font-size:clamp(28px,3.4vw,42px);line-height:1.3;margin:0 0 12px;font-weight:900}
+.two ul{margin:0;padding-inline-start:20px;font-size:17px}.two li{margin-bottom:8px}
+.end{flex-direction:column}
+.credits{font-size:15px;color:var(--muted);max-width:780px;margin:44px auto 0;line-height:2}
+@media(max-width:700px){
+  body{font-size:17px}
+  section{padding:0 5vw;align-items:flex-end;padding-bottom:9vh}section.c{align-items:center;padding-bottom:0}section.pin{align-items:flex-start;padding-bottom:0}.sum b{font-size:30px}.sum{font-size:16px;line-height:1.6}.row{min-height:116px;align-content:flex-start}#pick{flex-basis:100%;font-size:15.5px}
+  .glass,.bare{width:100%}.glass{padding:20px}.bare{background:rgba(9,15,20,.66);padding:20px;border-radius:4px}
+  #prog{display:none}#shade{background:linear-gradient(0deg,rgba(6,12,18,.7),rgba(6,12,18,0) 60%)}
+  .cells{height:40px;gap:0}.bandbox{padding:16px 14px}.lab{font-size:12px}.lab b{font-size:13px}
+}
 </style>
-<header class="hero" id="top">
- <div class="bgimg" id="heroimg" role="img" aria-label="كثبان الربع الخالي قرب بداية خط شيبة"></div>
- <div class="wrap top">نايف فوزان الشريف</div>
- <div class="body">
-  <div class="wrap" style="width:100%">
-   <h1 id="h1">42 قطاعاً من 185 على خطَّي النفط تحتاج إجراءً عاجلاً</h1>
-   <p class="lead">فحص للسيول وزحف الرمال والمنحدرات والسبخات على خط شرق-غرب وخط شيبة-بقيق، ببيانات مفتوحة وصور أقمار صناعية.</p>
-   <div class="acts">
-    <a class="btn pri" href="#story">شاهد النتائج</a>
-    <a class="btn sec" href="#explore">استكشف الخريطة</a>
-   </div>
-  </div>
- </div>
- <a class="cue" href="#story" aria-label="انزل للقصة"><span></span></a>
-</header>
 
-<style>
-.story{position:relative;background:var(--bg)}
-.stick{position:sticky;top:0;height:100svh;z-index:0;overflow:hidden}
-#smap{position:absolute;inset:0;background:#1b2530}
-.stick::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(14,19,24,.55) 100%);z-index:1}
-.chapters{position:relative;z-index:2;margin-top:-100svh;pointer-events:none}
-.ch{min-height:115svh;display:flex;align-items:center;padding-inline:max(4vw,16px)}
-.ch:first-child{min-height:170svh}
-.box{pointer-events:auto;width:min(430px,100%);background:rgba(14,19,24,.86);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:26px 26px 24px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.ch:first-child .box{position:sticky;top:22svh}
-.box .tag{display:inline-block;font-size:13.5px;color:var(--sand);margin-bottom:8px}
-.box h2{font-size:clamp(24px,2.4vw,32px);margin-bottom:12px}
-.box p{color:#d6dbe0}
-.box .keys{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px;font-size:14px;color:var(--mut)}
-.box .keys span{display:inline-flex;align-items:center;gap:7px}
-.box .keys i{width:18px;height:5px;border-radius:3px;display:inline-block}
-.box .nums{display:flex;gap:28px;margin-top:18px}
-.box .nums b{display:block;font-family:var(--disp);font-size:30px;line-height:1.1;color:var(--sand);font-variant-numeric:tabular-nums}
-.box .nums span{font-size:14px;color:var(--mut)}
-.rail{position:absolute;left:max(2.5vw,14px);top:50%;transform:translateY(-50%);z-index:3;display:flex;gap:14px;align-items:stretch}
-.rail .track{position:relative;width:2px;background:rgba(255,255,255,.22);border-radius:2px;overflow:hidden}
-.rail .track i{position:absolute;inset:0;background:var(--org);transform-origin:top;transform:scaleY(0)}
-.rail ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
-.rail li{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.75);font-size:14px;transition:color 300ms ease}
-.rail li span{background:rgba(14,19,24,.75);padding:3px 10px;border-radius:12px}
-.rail li b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:600 13px/1 var(--disp);background:rgba(14,19,24,.75);border:1.5px solid rgba(255,255,255,.4);transition:background-color 300ms ease,border-color 300ms ease,transform 400ms var(--ease)}
-.rail li.on{color:#fff}.rail li.on b{background:var(--org);border-color:var(--org);color:#1a1006;transform:scale(1.12)}
-.rail li.done b{border-color:var(--org)}
-.hud{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:16px;background:rgba(14,19,24,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:10px 16px}
-.hud .km{font-family:var(--disp);font-weight:700;font-size:18px;color:var(--sand);min-width:150px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.hud .km small{display:block;font:400 12px/1.3 "IBM Plex Sans Arabic",sans-serif;color:var(--mut)}
-.mini{display:flex;flex-direction:column;gap:6px;width:min(300px,46vw)}
-.mrow{position:relative;display:flex;gap:1px;height:7px}
-.mrow s{flex:var(--w) 1 0;background:var(--c);border-radius:1px;opacity:.18;transition:opacity 260ms ease;text-decoration:none}
-.mrow s.v{opacity:1}
-.mrow em{position:absolute;top:-4px;bottom:-4px;border:1.5px solid #fff;border-radius:4px;opacity:0;transition:left 700ms var(--ease),width 700ms var(--ease),opacity 300ms ease}
-@media(max-width:760px){.ch{align-items:flex-end;padding-bottom:118px}.ch:first-child .box{top:auto}.box{padding:20px}.box .nums b{font-size:24px}.rail{top:16px;transform:none;left:50%;translate:-50% 0}.rail .track{display:none}.rail ol{flex-direction:row;gap:8px}.rail li span{display:none}.rail li b{width:26px;height:26px}.hud{bottom:14px;padding:8px 12px;gap:10px}.hud .km{min-width:auto;font-size:15px}}
-.maplibregl-ctrl-attrib{font-size:11px;direction:ltr}
-.maplibregl-popup-content{background:#0e1318;color:#f3eee4;font:14px "IBM Plex Sans Arabic",sans-serif;direction:rtl;padding:6px 10px;border-radius:8px;border:1px solid #2b3742}
-.maplibregl-popup-tip{display:none}
-</style>
-<section class="story" id="story" aria-label="قصة النتائج">
- <div class="stick">
-  <div id="smap" aria-hidden="true"></div>
-  <nav class="rail" aria-label="محطات القصة">
-   <div class="track"><i id="railfill"></i></div>
-   <ol id="railol"></ol>
-  </nav>
-  <div class="hud" aria-hidden="true">
-   <div class="km" id="hudkm">كيلو 0<small>شرق-غرب</small></div>
-   <div class="mini"><div class="mrow" id="mEW"></div><div class="mrow" id="mSH"></div></div>
+<div id="sky"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="shade"></div>
+<div id="labels" aria-hidden="true"></div>
+<div id="veil"></div>
+<div id="clouds" aria-hidden="true"><img src="cloud0.webp" alt=""><img src="cloud1.webp" alt=""><img src="cloud2.webp" alt=""><img src="cloud0.webp" alt=""><img src="cloud1.webp" alt=""></div>
+<div id="dusk"></div>
+<div id="prog" aria-hidden="true"></div>
+<div id="loader" role="status"><div><b id="lp">0%</b><p id="lm">نحمّل التضاريس</p></div></div>
+
+<main id="story">
+
+<section class="c" data-k="night"><div>
+  <p class="intro">خطّان يعبران المملكة: واحد من بقيق إلى ينبع، وواحد من رمال شيبة إلى بقيق.</p>
+  <p class="intro">الأنبوب ثابت في مكانه، لكن الأرض حوله تتحرك.</p>
+  <p class="hint">مرّر للأسفل</p>
+</div></section>
+
+<section class="c" data-k="title"><div>
+  <h1>حيث يمرّ الأنبوب</h1>
+  <p class="sub">فحص المخاطر الطبيعية على خطي شرق–غرب وشيبة–بقيق: الرمال، والسيول، والمنحدرات، والسبخات</p>
+</div></section>
+
+<section class="tall" data-k="ew"><div class="bare">
+  <p class="k">خط شرق–غرب</p>
+  <span class="big"><bdi>1,212</bdi><small>كم</small></span>
+  <p>من بقيق قرب الخليج إلى ينبع على البحر الأحمر، عبر الدهناء ونجد وجبال الحجاز.</p>
+  <p class="note">المسار من بيانات مفتوحة (OpenStreetMap) ومعروض بمقياس عام. الارتفاعات في هذه الخريطة مضخّمة 22 مرة.</p>
+</div></section>
+
+<section class="tall" data-k="sh"><div class="bare">
+  <p class="k">خط شيبة–بقيق</p>
+  <span class="big"><bdi>641.5</bdi><small>كم</small></span>
+  <p>يبدأ من الربع الخالي ويصعد شمالاً، ثم يمر على سبخات قريبة من الساحل قبل أن يصل إلى بقيق.</p>
+</div></section>
+
+<section data-k="ask"><div class="glass">
+  <p class="k">كيف سألنا الأرض</p>
+  <span class="big"><bdi>185</bdi><small>قطاعاً</small></span>
+  <p>قسمنا الخطين إلى قطاعات طول الواحد 10 كم، وسألنا كل قطاع: كم رملاً حولك؟ أي وادٍ يعبرك؟ كم انحدارك؟ وهل أرضك سبخة؟</p>
+  <p class="note">الارتفاعات من نموذج الارتفاع الرقمي (DEM) كوبرنيكوس بدقة 30 م، والأودية من HydroSHEDS، والرمل والسبخات من صور سنتينل-2، والرياح من بيانات ERA5 كل ساعة لعشر سنوات.</p>
+</div></section>
+
+<section data-k="weights"><div class="glass">
+  <p class="k">من الأخطر داخل الفئة الواحدة؟</p>
+  <div class="w3">
+    <div><b>54%</b><span>السيول</span></div>
+    <div><b>30%</b><span>الرمال</span></div>
+    <div><b>16%</b><span>التضاريس</span></div>
   </div>
- </div>
- <div class="chapters">
-  <article class="ch" data-ch="0"><div class="box">
-   <span class="tag">من فوق الجزيرة العربية</span>
-   <h2>خطان يقطعان أربع بيئات</h2>
-   <p>خط شرق-غرب من بقيق إلى ينبع، وخط شيبة-بقيق من الربع الخالي. انزل وشف الخطين يرتسمون كيلو كيلو، وكل قطاع طوله 10 كم بلون أشد خطر فيه.</p>
-   <div class="nums"><div><b data-n="1212">1,212 كم</b><span>شرق-غرب</span></div><div><b data-n="641">641 كم</b><span>شيبة-بقيق</span></div><div><b data-n="185">185</b><span>قطاعاً</span></div></div>
-   <div class="keys"><span><i style="background:#c0283a"></i>عالٍ جداً</span><span><i style="background:#ef8a62"></i>عالٍ</span><span><i style="background:#f2c760"></i>متوسط</span><span><i style="background:#4fae62"></i>منخفض</span></div>
-  </div></article>
-  <article class="ch" data-ch="1"><div class="box">
-   <span class="tag">شرق-غرب، من كيلو 180 إلى 250</span>
-   <h2>الدهناء: كثبان تتحرك فوق الخط</h2>
-   <p>يغطي الرمل أغلب القطاعات هنا. وفي القطاعين من كيلو 200 إلى 220 تتحرك 83% من الكثبان، بسرعة 2 إلى 6 أمتار في السنة، باتجاه الرياح نفسه.</p>
-  </div></article>
-  <article class="ch" data-ch="2"><div class="box">
-   <span class="tag">شرق-غرب، من كيلو 900 إلى ينبع</span>
-   <h2>غرب نجد والحجاز: أودية كبيرة ومنحدرات</h2>
-   <p>يعبر الخط هنا أكبر أودية مساره، وأكبرها حوضه 15,882 كم² عند كيلو 982. وفي آخر 170 كم انحدارات تتجاوز 30 درجة في 11 قطاعاً متتالياً.</p>
-  </div></article>
-  <article class="ch" data-ch="3"><div class="box">
-   <span class="tag">شيبة-بقيق، أول 240 كم</span>
-   <h2>شيبة: الربع الخالي يغطي الخط</h2>
-   <p>كل القطاعات هنا عالية الخطورة جداً: رمل يغطي 86 إلى 100% وأغلب الكثبان تتحرك، حتى 10 أمتار في السنة عند أقوى الرياح.</p>
-  </div></article>
-  <article class="ch" data-ch="4"><div class="box">
-   <span class="tag">شيبة-بقيق، من كيلو 410 إلى 440</span>
-   <h2>السبخات قرب الساحل</h2>
-   <p>أرض ملحية رطبة تغطي حتى 19% من القطاع. الملح يسرّع تآكل الأنبوب من الخارج، فالإجراء فحص طبقة الطلاء والحماية الكاثودية بشكل متكرر.</p>
-  </div></article>
-  <article class="ch" data-ch="5"><div class="box">
-   <span class="tag">شرق-غرب</span>
-   <h2>10 أماكن آمنة للمنشآت</h2>
-   <p>قطاعات بلا رمل ولا سبخات، وأكبر وادٍ فيها أقل من 30 كم²، وانحدارها أقل من 10 درجات. أنسبها لقاعدة طوارئ من كيلو 1040 إلى 1050، آخر قطاع آمن قبل الحجاز.</p>
-  </div></article>
- </div>
+  <p class="note">فئة القطاع هي أشد خطر فيه، والأوزان ترتّب القطاعات داخل الفئة. الأوزان بالتحليل الهرمي (AHP)، ونسبة الاتساق 0.008، والمقبول أقل من 0.10.</p>
+</div></section>
+
+<section class="c" data-k="sandT"><h2 class="ch">حيث تعبر الرمال</h2></section>
+
+<section data-k="dahna"><div class="bare">
+  <p class="k">الدهناء، من كيلو 200 إلى 220</p>
+  <span class="big"><bdi>83%</bdi></span>
+  <p>من بقع الكثبان التي قسناها هنا تتحرك. وأعلى قطاع في ترتيب خط شرق–غرب كله يقع هنا: من كيلو 200 إلى 210.</p>
+  <p class="note">قارنّا صورتي شتاء 2021 وشتاء 2025 في 6 بقع لكل قطاع. الارتفاعات مضخّمة 6 مرات.</p>
+</div></section>
+
+<section class="tall" data-k="drift"><div class="glass">
+  <p class="k">الرمل يمشي مع الريح</p>
+  <span class="big"><bdi>4.2</bdi><small>متر في السنة</small></span>
+  <p>سرعة الكثبان من كيلو 200 إلى 210. واتجاهها 149 درجة، قريب من اتجاه الرياح الناقلة للرمل في المكان نفسه: 153 درجة.</p>
+  <p class="note">خطأ القياس نحو 3 م. الخطوط المتحركة عرض توضيحي مبني على طبقة الرمل واتجاه الكثبان المقاس، وليس محاكاة فيزيائية.</p>
+</div></section>
+
+<section class="c" data-k="seaT"><h2 class="ch">بحرٌ من رمل</h2></section>
+
+<section class="tall" data-k="shaybah"><div class="bare">
+  <p class="k">خط شيبة، من كيلو 140 إلى 150</p>
+  <span class="big"><bdi>7.6</bdi><small>متر في السنة</small></span>
+  <p>كل البقع التي قسناها هنا تتحرك. وأول 240 كم من هذا الخط كلها في فئة الخطر العالي جداً، والرمل يغطي من 51% إلى 100% من كل قطاع فيها.</p>
+  <p class="note">الخطوط المتحركة عرض توضيحي مبني على طبقة الرمل واتجاه الكثبان المقاس (178 درجة)، وليس محاكاة فيزيائية. الارتفاعات مضخّمة 6 مرات.</p>
+</div></section>
+
+<section class="c" data-k="valT"><h2 class="ch">حين يقطع الوادي الأنبوب</h2></section>
+
+<section data-k="valley"><div class="bare">
+  <p class="k">غرب نجد، من كيلو 980 إلى 990</p>
+  <span class="big"><bdi>15,882</bdi><small>كم²</small></span>
+  <p>مساحة الأرض التي يصبّ مطرها في وادٍ واحد يعبر الخط هنا. هذا أكبر حوض على المسار كله.</p>
+  <p class="note">مساحة الحوض من قاعدة HydroSHEDS. الارتفاعات مضخّمة 5 مرات.</p>
+</div></section>
+
+<section class="tall" data-k="flow"><div class="glass">
+  <p class="k">الأودية الكبيرة</p>
+  <span class="big"><bdi>9</bdi><small>قطاعات</small></span>
+  <p>على خط شرق–غرب تعبر أودية حوض الواحد منها 1,000 كم² أو أكثر، وكلها في فئة الخطر العالي جداً.</p>
+  <p class="note">الضوء يمشي باتجاه الجريان المحسوب من نموذج الارتفاع (Flow Direction). عرض توضيحي مبني على طبقة اتجاه الجريان، وليس محاكاة فيزيائية.</p>
+</div></section>
+
+<section class="c" data-k="slopeT"><h2 class="ch">الجدار قبل البحر</h2></section>
+
+<section data-k="slope"><div class="bare">
+  <p class="k">جبال الحجاز، من كيلو 1100 إلى 1110</p>
+  <span class="big"><bdi>46.5°</bdi></span>
+  <p>أشد انحدار على مسار الخط. وفي هذا القطاع وحده يصل فرق الارتفاع حول الخط إلى 1,727 م.</p>
+  <p class="note">الانحدار من نموذج الارتفاع الرقمي على المسار نفسه. الارتفاعات مضخّمة مرتين.</p>
+</div></section>
+
+<section class="tall" data-k="steep"><div class="glass">
+  <p class="k">110 كم من المنحدرات</p>
+  <span class="big"><bdi>11</bdi><small>قطاعاً متتالياً</small></span>
+  <p>من كيلو 1050 إلى 1160، في كل قطاع منها انحدار 30 درجة أو أكثر.</p>
+  <div class="leg"><span style="--c:#d9432d">30 درجة فأكثر</span><span style="--c:#efa24a">من 15 إلى 30</span></div>
+  <p class="note">اللون من طبقة الانحدار داخل نطاق التحليل فقط، وهو 5 كم من كل جهة من الخط.</p>
+</div></section>
+
+<section class="c" data-k="saltT"><h2 class="ch">أرضٌ من ملح</h2></section>
+
+<section class="tall" data-k="sabkha"><div class="bare">
+  <p class="k">خط شيبة، من كيلو 430 إلى 440</p>
+  <span class="big"><bdi>19%</bdi></span>
+  <p>من أرض القطاع سبخة: أرض ملحية رطبة. والملوحة والرطوبة من ظروف تآكل المعدن، فالأولوية هنا لفحص طبقة الطلاء والحماية من التآكل.</p>
+  <p class="note">السبخات باللون الفاتح، من صور سنتينل-2 داخل نطاق التحليل فقط. الارتفاعات مضخّمة 6 مرات.</p>
+</div></section>
+
+<section class="tall pin" data-k="final"><div class="wide bandbox">
+  <div class="head"><p class="sum"><b>42</b> قطاعاً من 185 خطرها عالٍ جداً: 13 على خط شرق–غرب، و29 على خط شيبة.</p>
+    <div class="leg"><span style="--c:var(--vh)">عالٍ جداً</span><span style="--c:var(--h)">عالٍ</span><span style="--c:var(--m)">متوسط</span><span style="--c:var(--l)">منخفض</span></div></div>
+  <div class="band"><div class="ends"><span>بقيق</span><b>شرق–غرب</b><span>ينبع</span></div><div class="cells" id="bEW" tabindex="0" role="slider" aria-label="قطاعات خط شرق–غرب" aria-valuemin="1" aria-valuemax="121" aria-valuenow="1"></div></div>
+  <div class="band"><div class="ends"><span>شيبة</span><b>شيبة–بقيق</b><span>بقيق</span></div><div class="cells" id="bSH" tabindex="0" role="slider" aria-label="قطاعات خط شيبة–بقيق" aria-valuemin="1" aria-valuemax="64" aria-valuenow="1"></div></div>
+  <div class="row"><p id="pick" aria-live="polite"></p><span><button id="go3d" hidden>شاهده بالتضاريس</button><button id="back" hidden>الخريطة كاملة</button></span></div>
+</div></section>
+
+<section data-k="prio"><div class="glass" style="width:min(470px,100%)">
+  <p class="k">من أين نبدأ على خط شرق–غرب؟</p>
+  <ol class="prio">
+    <li>من كيلو 200 إلى 210<span>رمال</span></li>
+    <li>من كيلو 1140 إلى 1150<span>سيول</span></li>
+    <li>من كيلو 220 إلى 230<span>رمال</span></li>
+    <li>من كيلو 1050 إلى 1060<span>سيول</span></li>
+    <li>من كيلو 610 إلى 620<span>سيول</span></li>
+  </ol>
+  <p class="note">الترتيب بالفئة أولاً، ثم بالمؤشر المركب داخل الفئة.</p>
+</div></section>
+
+<section data-k="trust"><div class="bare">
+  <p class="k">هل النتيجة ثابتة؟</p>
+  <span class="big"><bdi>1,000</bdi><small>تجربة</small></span>
+  <p>غيّرنا حدود التصنيف عشوائياً وأعدنا الحساب ألف مرة. بقي تصنيف القطاع كما هو في 93% من التجارب على خط شرق–غرب، و88% على خط شيبة، في المتوسط.</p>
+  <p class="note">بعض القطاعات على الحد بين فئتين، ومنها من كيلو 220 إلى 230 في الدهناء: ثبت في 52% من التجارب.</p>
+</div></section>
+
+<section class="c" data-k="recs"><div class="two">
+  <div class="glass" style="width:auto"><h2>ماذا نفعل؟</h2><ul>
+    <li>الرمال: مصدات وإزالة دورية، وقياس حركة الكثبان كل سنة.</li>
+    <li>الأودية: التأكد من عمق الدفن والحماية من النحر، وتفتيش بعد كل سيل كبير.</li>
+    <li>المنحدرات: مراقبة ثبات السفوح وتصريف المياه.</li>
+    <li>السبخات: فحص الطلاء والحماية من التآكل.</li>
+    <li>10 قطاعات على خط شرق–غرب هادئة طبيعياً، وتصلح لمخازن الصيانة.</li></ul></div>
+  <div class="glass" style="width:auto"><h2>ما الذي لا نعرفه؟</h2><ul>
+    <li>المسار من بيانات مفتوحة، وليس مساراً رسمياً.</li>
+    <li>لا نعرف عمق الدفن ولا الحماية الموجودة فعلاً، فهذا فحص للأرض لا للأنبوب.</li>
+    <li>الدراسة مكتبية بلا تحقق ميداني.</li>
+    <li>دقة الارتفاع 30 م لا تلتقط العبّارات الصغيرة.</li>
+    <li>السيول على خط شيبة صُنّفت منخفضة بعد فحص أكبر 31 عبوراً بالصور: لا مجرى واضح فيها.</li></ul></div>
+</div></section>
+
+<section class="c end" data-k="end">
+  <h2 class="ch">الأرض ستبقى تتحرك</h2>
+  <p class="sub" style="margin-top:20px">وهذه الخرائط تقول أين نراقبها أولاً.</p>
+  <p class="credits">نايف فوزان الشريف · جامعة أم القرى · نظم المعلومات الجغرافية<br>
+  التحليل في ArcGIS Pro وGoogle Earth Engine. البيانات: OpenStreetMap، وCopernicus DEM GLO-30، وHydroSHEDS، وSentinel-2، وERA5. الصور الفضائية: Esri World Imagery، معالجة لونياً، ومبسّطة حول المسار. يعرض الموقع المخاطر الطبيعية فقط.</p>
 </section>
+</main>
 
-<style>
-.explore{padding-block:clamp(48px,7vw,96px)}
-.explore h2,.strip h2,.how h2{font-size:clamp(28px,3.4vw,42px)}
-.explore .sub{color:var(--mut);margin-top:10px}
-.tools{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:26px 0 16px}
-.grp{display:flex;flex-wrap:wrap;gap:6px}
-.chip{min-height:44px;padding:8px 16px;border-radius:22px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;font:inherit;font-size:15px;display:inline-flex;align-items:center;gap:8px;transition:transform 160ms var(--ease),background-color 180ms ease,color 180ms ease}
-.chip:active{transform:scale(0.97)}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chip i{width:12px;height:12px;border-radius:3px;display:inline-block}
-.stage{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px}
-@media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr)}}
-#xmap{height:min(68vh,640px);min-height:420px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#1b2530}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px}
-.card .where{color:var(--mut);font-size:14px}
-.card h3{font-size:26px}
-.pills{display:flex;gap:8px;flex-wrap:wrap}
-.pill{padding:3px 12px;border-radius:12px;font-weight:600;font-size:14px;color:#1b1b1b}
-.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 14px;font-size:15px;margin:0}
-.kv dt{color:var(--mut)}.kv dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
-.act{border-top:1px solid var(--line);padding-top:12px}
-.act b{color:var(--org);display:block;font-size:14px;margin-bottom:2px}
-.note{color:var(--dim);font-size:13.5px}
-</style>
-<section class="explore" id="explore">
- <div class="wrap">
-  <h2 class="rv">استكشف كل قطاع</h2>
-  <p class="sub">اسحب الخريطة وقرّب، واضغط على أي قطاع أو على شريط الخطين تحتها، لتعرف خطره وأرقامه والإجراء المقترح.</p>
-  <div class="tools">
-   <div class="grp" id="lines" role="group" aria-label="الخط">
-    <button class="chip" id="ln-all" data-l="all" aria-pressed="true">الخطان</button>
-    <button class="chip" id="ln-EW" data-l="EW" aria-pressed="false">شرق-غرب</button>
-    <button class="chip" id="ln-SH" data-l="SH" aria-pressed="false">شيبة-بقيق</button>
-   </div>
-   <div class="grp" id="classes" role="group" aria-label="درجة الخطر"></div>
-   <button class="chip" id="t-val" aria-pressed="true"><i style="background:var(--fl);border-radius:50%"></i>أكبر 10 أودية</button>
-   <button class="chip" id="t-safe" aria-pressed="false"><i style="background:#1e8c4e;border-radius:50%"></i>القطاعات الآمنة</button>
-  </div>
-  <div class="stage">
-   <div id="xmap" data-lenis-prevent aria-label="خريطة القطاعات التفاعلية"></div>
-   <aside class="card" id="card" aria-live="polite"></aside>
-  </div>
- </div>
-</section>
-
-<style>
-.strip{background:var(--bg2);padding-block:clamp(48px,7vw,88px)}
-.strip .sub{color:var(--mut);margin:10px 0 28px}
-.row{margin-bottom:26px}
-.row .lbl{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--sand);font-weight:600;margin-bottom:8px}
-.cells{display:flex;height:46px;gap:1px}
-.cells button{flex:var(--w) 1 0;border:0;padding:0;cursor:pointer;border-radius:2px;background:var(--c);transition:transform 160ms var(--ease),opacity 200ms ease}
-.cells button.sel{outline:2px solid #fff;outline-offset:1px;position:relative;z-index:1}
-.cells button.off{opacity:.16}
-@media (hover:hover) and (pointer:fine){.cells button:hover{transform:translateY(-3px)}}
-.axis{display:flex;justify-content:space-between;color:var(--dim);font-size:12.5px;margin-top:6px;direction:ltr;font-variant-numeric:tabular-nums}
-</style>
-<section class="strip" id="strip">
- <div class="wrap">
-  <h2 class="rv">الخطان مفرودان بالكيلومتر</h2>
-  <p class="sub">كل خانة قطاع طوله 10 كم، ولونها درجة خطره، والكيلو صفر على اليمين. اضغط خانة لتفتحها في الخريطة.</p>
-  <div class="row"><div class="lbl"><span>بقيق</span><span>خط شرق-غرب، 1,212 كم</span><span>ينبع</span></div><div class="cells" id="cEW"></div><div class="axis" id="aEW"></div></div>
-  <div class="row"><div class="lbl"><span>شيبة</span><span>خط شيبة-بقيق، 641 كم</span><span>بقيق</span></div><div class="cells" id="cSH"></div><div class="axis" id="aSH"></div></div>
- </div>
-</section>
-
-<style>
-.how{padding-block:clamp(48px,7vw,96px)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px 36px;margin-top:30px}
-.steps h3{font-size:19px;color:var(--sand);margin-bottom:8px}
-.steps p{color:var(--mut);font-size:15.5px}
-.rules{margin-top:40px;overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:14.5px}
-th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:right;vertical-align:top}
-th{color:var(--sand);font-weight:600}
-td:first-child{color:var(--ink);font-weight:600}
-td{color:var(--mut)}
-@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--sand)}.stack td:empty{display:none}}
-</style>
-<section class="how" id="how">
- <div class="wrap">
-  <h2 class="rv">كيف وصلنا للنتيجة</h2>
-  <div class="steps">
-   <div><h3>بناء المسار</h3><p>ربطت 2,352 قطعة أنابيب من OpenStreetMap بأقصر مسار، ونظّفت الانحرافات، وطابقت الطول المنشور لكل خط.</p></div>
-   <div><h3>قياس كل خطر</h3><p>الأودية من HydroSHEDS، والانحدار من ارتفاعات بدقة 30 م، والرمل والسبخات من صور سنتينل-2 عبر Earth Engine، والرياح من بيانات ساعية لعشر سنوات.</p></div>
-   <div><h3>حركة الكثبان</h3><p>قارنت صورتي شتاء 2021 وشتاء 2025 في 6 بقع لكل قطاع، وقبلت الحركة فقط إذا وافقت اتجاه الرياح.</p></div>
-   <div><h3>التصنيف والتحقق</h3><p>درجة القطاع هي أشد خطر فيه. فحصت المشروع ثلاث مرات، وغيّرت حدود التصنيف 1000 مرة: ثبت 93% من تصنيف شرق-غرب و88% من شيبة.</p></div>
-  </div>
-  <div class="rules">
-   <table class="stack">
-    <thead><tr><th>الخطر</th><th>عالٍ جداً</th><th>عالٍ</th><th>متوسط</th></tr></thead>
-    <tbody>
-     <tr><td>السيول</td><td>حوض 1,000 كم² فأكثر</td><td>حوض 300 كم² فأكثر، أو 10 أودية</td><td>حوض 30 كم² فأكثر، أو 4 أودية</td></tr>
-     <tr><td>الرمال</td><td>رمل يغطي نصف القطاع، وثلث الكثبان تتحرك</td><td>رمل يغطي نصف القطاع</td><td>رمل يغطي 15% من القطاع</td></tr>
-     <tr><td>المنحدرات</td><td></td><td>انحدار 30 درجة فأكثر</td><td>انحدار 15 درجة فأكثر</td></tr>
-     <tr><td>السبخات</td><td></td><td>سبخة تغطي 15% من القطاع</td><td>سبخة تغطي 5% من القطاع</td></tr>
-    </tbody>
-   </table>
-  </div>
- </div>
-</section>
-
-<style>
-footer{border-top:1px solid var(--line);padding-block:32px;color:var(--dim);font-size:14px}
-footer b{color:var(--ink);font-family:var(--disp);font-weight:500}
-footer p+p{margin-top:6px}
-</style>
-<footer>
- <div class="wrap">
-  <p><b>نايف فوزان الشريف</b>، Naif Al Sherif. مشروع نظم معلومات جغرافية، ديسمبر 2026.</p>
-  <p>البيانات: OpenStreetMap وCopernicus DEM وHydroSHEDS وSentinel-2 وERA5. الصور: Esri World Imagery. الخرائط بمكتبة MapLibre. المشروع يعرض المخاطر الطبيعية فقط ولا يعرض مواقع منشآت الخطوط، والمسار من بيانات مفتوحة وليس مساراً رسمياً.</p>
- </div>
-</footer>
-
-<script type="application/json" id="data">[[{"id":1,"k0":0.0,"k1":10.0,"cls":"High","sand":0.542,"mob":0.0,"rate":null,"A":186.1,"n10":4,"slope":5.6,"sab":0.006,"dp":100.8,"prio":34,"stab":0.718,"safe":0,"line":"EW","drv":"sand"},[[49.682,25.9302],[49.6797,25.9116],[49.6773,25.9087],[49.6768,25.9064],[49.6714,25.898],[49.6715,25.8963],[49.6669,25.8896],[49.6644,25.8833],[49.6578,25.8742],[49.6571,25.874],[49.6442,25.8486]]],[{"id":2,"k0":10.0,"k1":20.0,"cls":"High","sand":0.661,"mob":0.0,"rate":null,"A":185.1,"n10":3,"slope":10.9,"sab":0.01,"dp":89.8,"prio":27,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[49.6442,25.8486],[49.6014,25.7726],[49.6023,25.7708],[49.6,25.7686]]],[{"id":3,"k0":20.0,"k1":30.0,"cls":"High","sand":0.681,"mob":0.0,"rate":null,"A":78.5,"n10":1,"slope":8.2,"sab":0.029,"dp":89.8,"prio":43,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[49.6,25.7686],[49.5953,25.7642],[49.5809,25.7599],[49.5632,25.7527],[49.5573,25.7528],[49.5438,25.7487],[49.5379,25.7498],[49.5067,25.7429]]],[{"id":4,"k0":30.0,"k1":40.0,"cls":"Moderate","sand":0.287,"mob":0.0,"rate":null,"A":21.5,"n10":4,"slope":29.9,"sab":0.008,"dp":89.8,"prio":60,"stab":0.517,"safe":0,"line":"EW","drv":"flood+sand+terrain"},[[49.5067,25.7429],[49.4975,25.739],[49.4968,25.7365],[49.4897,25.7317],[49.483,25.7287],[49.4667,25.7125],[49.4624,25.7129],[49.4582,25.7077],[49.4577,25.7038],[49.446,25.6932],[49.4415,25.6908],[49.4329,25.6917]]],[{"id":5,"k0":40.0,"k1":50.0,"cls":"Moderate","sand":0.342,"mob":0.0,"rate":null,"A":104.7,"n10":2,"slope":10.1,"sab":0.009,"dp":86.2,"prio":68,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand"},[[49.4329,25.6917],[49.4282,25.6921],[49.4115,25.6845],[49.4025,25.6832],[49.3963,25.6796],[49.3928,25.6758],[49.3884,25.6729],[49.3828,25.6752],[49.3777,25.6743],[49.3742,25.6773],[49.3658,25.6767],[49.3504,25.6715],[49.343,25.6696]]],[{"id":6,"k0":50.0,"k1":60.0,"cls":"High","sand":0.792,"mob":0.0,"rate":null,"A":8.2,"n10":0,"slope":11.0,"sab":0.0,"dp":86.2,"prio":52,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[49.343,25.6696],[49.3404,25.6689],[49.3341,25.6696],[49.3311,25.6693],[49.3254,25.6708],[49.3118,25.6687],[49.298,25.6622],[49.2952,25.6621],[49.2925,25.659],[49.2608,25.6406],[49.2574,25.6418],[49.2543,25.6398]]],[{"id":7,"k0":60.0,"k1":70.0,"cls":"High","sand":0.773,"mob":0.0,"rate":null,"A":52.1,"n10":3,"slope":8.2,"sab":0.0,"dp":85.0,"prio":39,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[49.2543,25.6398],[49.2427,25.6314],[49.2429,25.6269],[49.2393,25.6227],[49.1655,25.622]]],[{"id":8,"k0":70.0,"k1":80.0,"cls":"Very High","sand":0.834,"mob":0.33,"rate":4.9,"A":52.7,"n10":1,"slope":7.2,"sab":0.0,"dp":85.0,"prio":13,"stab":0.519,"safe":0,"line":"EW","drv":"sand"},[[49.1655,25.622],[49.1337,25.6218],[49.066,25.619]]],[{"id":9,"k0":80.0,"k1":90.0,"cls":"High","sand":0.768,"mob":0.17,"rate":6.0,"A":78.4,"n10":2,"slope":6.7,"sab":0.0,"dp":80.6,"prio":37,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[49.066,25.619],[48.9665,25.615]]],[{"id":10,"k0":90.0,"k1":100.0,"cls":"High","sand":0.715,"mob":0.0,"rate":null,"A":492.0,"n10":2,"slope":9.5,"sab":0.0,"dp":80.6,"prio":20,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand"},[[48.9665,25.615],[48.8957,25.607],[48.8755,25.6],[48.8691,25.5986]]],[{"id":11,"k0":100.0,"k1":110.0,"cls":"High","sand":0.605,"mob":0.0,"rate":null,"A":42.4,"n10":3,"slope":6.4,"sab":0.0,"dp":80.6,"prio":50,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[48.8691,25.5986],[48.8604,25.5967],[48.8364,25.5887],[48.8316,25.5852],[48.8241,25.5844],[48.8175,25.5804],[48.8031,25.5688],[48.7903,25.5625],[48.7832,25.5567]]],[{"id":12,"k0":110.0,"k1":120.0,"cls":"High","sand":0.359,"mob":0.0,"rate":null,"A":529.9,"n10":4,"slope":5.8,"sab":0.0,"dp":81.3,"prio":32,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[48.7832,25.5567],[48.7783,25.5527],[48.751,25.5397],[48.7234,25.532],[48.6928,25.5202]]],[{"id":13,"k0":120.0,"k1":130.0,"cls":"High","sand":0.182,"mob":0.0,"rate":null,"A":488.6,"n10":5,"slope":2.7,"sab":0.0,"dp":81.3,"prio":35,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[48.6928,25.5202],[48.6009,25.4856]]],[{"id":14,"k0":130.0,"k1":140.0,"cls":"High","sand":0.034,"mob":0.0,"rate":null,"A":460.2,"n10":3,"slope":2.8,"sab":0.0,"dp":83.9,"prio":49,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[48.6009,25.4856],[48.5091,25.4509]]],[{"id":15,"k0":140.0,"k1":150.0,"cls":"Low","sand":0.004,"mob":0.0,"rate":null,"A":0.0,"n10":0,"slope":2.4,"sab":0.003,"dp":83.9,"prio":121,"stab":1.0,"safe":1,"line":"EW","drv":"none"},[[48.5091,25.4509],[48.4174,25.416]]],[{"id":16,"k0":150.0,"k1":160.0,"cls":"Moderate","sand":0.067,"mob":0.0,"rate":null,"A":97.2,"n10":2,"slope":3.7,"sab":0.0,"dp":83.9,"prio":93,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[48.4174,25.416],[48.3257,25.381]]],[{"id":17,"k0":160.0,"k1":170.0,"cls":"Moderate","sand":0.48,"mob":0.33,"rate":6.4,"A":56.0,"n10":1,"slope":6.4,"sab":0.0,"dp":71.3,"prio":74,"stab":0.62,"safe":0,"line":"EW","drv":"flood+sand"},[[48.3257,25.381],[48.3042,25.3727],[48.2674,25.3614],[48.2327,25.3495]]],[{"id":18,"k0":170.0,"k1":180.0,"cls":"Moderate","sand":0.433,"mob":0.0,"rate":null,"A":127.6,"n10":2,"slope":12.6,"sab":0.0,"dp":71.3,"prio":61,"stab":0.844,"safe":0,"line":"EW","drv":"flood+sand"},[[48.2327,25.3495],[48.2289,25.3482],[48.218,25.3427],[48.1686,25.3249],[48.143,25.3113]]],[{"id":19,"k0":180.0,"k1":190.0,"cls":"High","sand":0.776,"mob":0.2,"rate":5.3,"A":10.4,"n10":1,"slope":3.4,"sab":0.0,"dp":61.9,"prio":53,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[48.143,25.3113],[48.057,25.266]]],[{"id":20,"k0":190.0,"k1":200.0,"cls":"High","sand":0.973,"mob":0.0,"rate":null,"A":373.3,"n10":2,"slope":6.0,"sab":0.0,"dp":61.9,"prio":19,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand"},[[48.057,25.266],[48.0148,25.2434],[47.9652,25.2361]]],[{"id":21,"k0":200.0,"k1":210.0,"cls":"Very High","sand":0.998,"mob":0.83,"rate":4.2,"A":256.2,"n10":7,"slope":7.4,"sab":0.0,"dp":61.9,"prio":1,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[47.9652,25.2361],[47.8674,25.2207]]],[{"id":22,"k0":210.0,"k1":220.0,"cls":"Very High","sand":1.0,"mob":0.83,"rate":2.4,"A":157.8,"n10":2,"slope":8.8,"sab":0.0,"dp":61.5,"prio":6,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[47.8674,25.2207],[47.7695,25.2056]]],[{"id":23,"k0":220.0,"k1":230.0,"cls":"Very High","sand":0.994,"mob":0.33,"rate":2.1,"A":272.3,"n10":7,"slope":10.2,"sab":0.0,"dp":61.5,"prio":3,"stab":0.519,"safe":0,"line":"EW","drv":"sand"},[[47.7695,25.2056],[47.6717,25.1906]]],[{"id":24,"k0":230.0,"k1":240.0,"cls":"High","sand":0.986,"mob":0.17,"rate":1.6,"A":49.3,"n10":4,"slope":8.4,"sab":0.0,"dp":63.7,"prio":29,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[47.6717,25.1906],[47.5739,25.1753]]],[{"id":25,"k0":240.0,"k1":250.0,"cls":"High","sand":0.545,"mob":0.0,"rate":null,"A":892.1,"n10":6,"slope":4.4,"sab":0.001,"dp":63.7,"prio":18,"stab":0.777,"safe":0,"line":"EW","drv":"flood+sand"},[[47.5739,25.1753],[47.4758,25.1615]]],[{"id":26,"k0":250.0,"k1":260.0,"cls":"Moderate","sand":0.197,"mob":0.0,"rate":null,"A":94.7,"n10":1,"slope":4.0,"sab":0.0,"dp":63.7,"prio":92,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand"},[[47.4758,25.1615],[47.4498,25.1575],[47.4093,25.1461],[47.4012,25.1448],[47.3798,25.1397]]],[{"id":27,"k0":260.0,"k1":270.0,"cls":"Moderate","sand":0.322,"mob":0.0,"rate":null,"A":136.1,"n10":2,"slope":12.2,"sab":0.0,"dp":76.7,"prio":63,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand"},[[47.3798,25.1397],[47.3213,25.1247],[47.2946,25.1191],[47.288,25.1154],[47.2848,25.1149]]],[{"id":28,"k0":270.0,"k1":280.0,"cls":"Moderate","sand":0.255,"mob":0.0,"rate":null,"A":51.5,"n10":2,"slope":12.9,"sab":0.0,"dp":76.7,"prio":83,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand"},[[47.2848,25.1149],[47.2592,25.1108],[47.233,25.1015],[47.2048,25.1007],[47.1881,25.0983]]],[{"id":29,"k0":280.0,"k1":290.0,"cls":"Low","sand":0.129,"mob":0.0,"rate":null,"A":4.9,"n10":0,"slope":4.7,"sab":0.0,"dp":70.1,"prio":116,"stab":0.848,"safe":0,"line":"EW","drv":"none"},[[47.1881,25.0983],[47.1489,25.0922],[47.1317,25.0915],[47.0902,25.085]]],[{"id":30,"k0":290.0,"k1":300.0,"cls":"Low","sand":0.041,"mob":0.0,"rate":null,"A":15.5,"n10":1,"slope":5.5,"sab":0.001,"dp":70.1,"prio":112,"stab":1.0,"safe":1,"line":"EW","drv":"none"},[[47.0902,25.085],[47.0263,25.0754],[46.9925,25.0694]]],[{"id":31,"k0":300.0,"k1":310.0,"cls":"Moderate","sand":0.128,"mob":0.0,"rate":null,"A":45.7,"n10":4,"slope":14.6,"sab":0.0,"dp":70.1,"prio":76,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[46.9925,25.0694],[46.9392,25.0594],[46.935,25.0598],[46.9262,25.0563],[46.8962,25.0497]]],[{"id":32,"k0":310.0,"k1":320.0,"cls":"Moderate","sand":0.227,"mob":0.0,"rate":null,"A":4.5,"n10":0,"slope":7.0,"sab":0.0,"dp":58.0,"prio":108,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[46.8962,25.0497],[46.8395,25.0372],[46.7997,25.0291]]],[{"id":33,"k0":320.0,"k1":330.0,"cls":"Moderate","sand":0.398,"mob":0.0,"rate":null,"A":238.6,"n10":3,"slope":7.3,"sab":0.0,"dp":58.0,"prio":59,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand"},[[46.7997,25.0291],[46.7029,25.0101]]],[{"id":34,"k0":330.0,"k1":340.0,"cls":"High","sand":0.208,"mob":0.0,"rate":null,"A":327.5,"n10":2,"slope":5.8,"sab":0.002,"dp":50.8,"prio":48,"stab":0.734,"safe":0,"line":"EW","drv":"flood"},[[46.7029,25.0101],[46.6708,25.0032],[46.6565,24.9984],[46.629,24.9919],[46.614,24.9872],[46.6087,24.9836]]],[{"id":35,"k0":340.0,"k1":350.0,"cls":"Moderate","sand":0.135,"mob":0.0,"rate":null,"A":56.5,"n10":2,"slope":7.0,"sab":0.001,"dp":50.8,"prio":95,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[46.6087,24.9836],[46.5924,24.9714],[46.5854,24.9679],[46.5693,24.9615],[46.5455,24.946],[46.5337,24.9403],[46.5297,24.9373],[46.5271,24.9338]]],[{"id":36,"k0":350.0,"k1":360.0,"cls":"High","sand":0.132,"mob":0.0,"rate":null,"A":651.3,"n10":2,"slope":21.9,"sab":0.0,"dp":50.8,"prio":28,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[46.5271,24.9338],[46.5162,24.9266],[46.5021,24.9197],[46.4944,24.9106],[46.4644,24.8884],[46.4469,24.8839]]],[{"id":37,"k0":360.0,"k1":370.0,"cls":"Moderate","sand":0.112,"mob":0.0,"rate":null,"A":48.9,"n10":1,"slope":28.4,"sab":0.0,"dp":50.1,"prio":71,"stab":0.635,"safe":0,"line":"EW","drv":"flood+terrain"},[[46.4469,24.8839],[46.4079,24.8838],[46.4022,24.8845],[46.394,24.8833],[46.381,24.8865],[46.3639,24.8874],[46.3485,24.8874]]],[{"id":38,"k0":370.0,"k1":380.0,"cls":"Moderate","sand":0.173,"mob":0.0,"rate":null,"A":177.3,"n10":5,"slope":16.5,"sab":0.0,"dp":50.1,"prio":56,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand+terrain"},[[46.3485,24.8874],[46.324,24.8905],[46.2991,24.8871],[46.2841,24.8831],[46.2621,24.8831],[46.2532,24.8865],[46.2515,24.8866]]],[{"id":39,"k0":380.0,"k1":390.0,"cls":"Moderate","sand":0.036,"mob":0.0,"rate":null,"A":86.2,"n10":8,"slope":29.5,"sab":0.0,"dp":39.2,"prio":55,"stab":0.543,"safe":0,"line":"EW","drv":"flood+terrain"},[[46.2515,24.8866],[46.2358,24.8874],[46.2218,24.8797],[46.2135,24.8785],[46.2045,24.8809],[46.1928,24.8791],[46.1829,24.8802],[46.1753,24.8797],[46.1707,24.8777],[46.1629,24.877],[46.1586,24.8758],[46.1564,24.8757]]],[{"id":40,"k0":390.0,"k1":400.0,"cls":"Moderate","sand":0.006,"mob":0.0,"rate":null,"A":11.4,"n10":2,"slope":28.6,"sab":0.0,"dp":39.2,"prio":94,"stab":0.622,"safe":0,"line":"EW","drv":"terrain"},[[46.1564,24.8757],[46.1514,24.8756],[46.1433,24.8793],[46.1347,24.8783],[46.1265,24.8756],[46.1136,24.8637],[46.1077,24.8607],[46.0982,24.8537],[46.0689,24.8469]]],[{"id":41,"k0":400.0,"k1":410.0,"cls":"Moderate","sand":0.129,"mob":0.0,"rate":null,"A":35.3,"n10":3,"slope":21.1,"sab":0.0,"dp":39.2,"prio":77,"stab":1.0,"safe":0,"line":"EW","drv":"flood+terrain"},[[46.0689,24.8469],[46.0482,24.842],[46.0184,24.8391],[45.9913,24.8308],[45.9725,24.8283]]],[{"id":42,"k0":410.0,"k1":420.0,"cls":"Moderate","sand":0.066,"mob":0.0,"rate":null,"A":70.0,"n10":1,"slope":10.1,"sab":0.0,"dp":41.1,"prio":97,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[45.9725,24.8283],[45.9543,24.826],[45.9516,24.8242],[45.921,24.8182],[45.8766,24.8073]]],[{"id":43,"k0":420.0,"k1":430.0,"cls":"High","sand":0.153,"mob":0.0,"rate":null,"A":619.2,"n10":6,"slope":6.7,"sab":0.0,"dp":41.1,"prio":31,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[45.8766,24.8073],[45.8255,24.7945],[45.8097,24.7935],[45.7798,24.7902]]],[{"id":44,"k0":430.0,"k1":440.0,"cls":"Moderate","sand":0.226,"mob":0.0,"rate":null,"A":20.3,"n10":1,"slope":21.5,"sab":0.0,"dp":51.5,"prio":88,"stab":1.0,"safe":0,"line":"EW","drv":"sand+terrain"},[[45.7798,24.7902],[45.6817,24.779]]],[{"id":45,"k0":440.0,"k1":450.0,"cls":"High","sand":0.406,"mob":0.0,"rate":null,"A":451.8,"n10":3,"slope":3.9,"sab":0.0,"dp":51.5,"prio":36,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[45.6817,24.779],[45.6405,24.7744],[45.6329,24.7747],[45.632,24.776],[45.6168,24.7719],[45.5848,24.7686]]],[{"id":46,"k0":450.0,"k1":460.0,"cls":"High","sand":0.904,"mob":0.0,"rate":null,"A":179.4,"n10":2,"slope":16.7,"sab":0.0,"dp":51.5,"prio":21,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[45.5848,24.7686],[45.4865,24.7587]]],[{"id":47,"k0":460.0,"k1":470.0,"cls":"High","sand":0.546,"mob":0.0,"rate":null,"A":244.0,"n10":5,"slope":9.6,"sab":0.0,"dp":53.8,"prio":26,"stab":0.749,"safe":0,"line":"EW","drv":"sand"},[[45.4865,24.7587],[45.3884,24.7471]]],[{"id":48,"k0":470.0,"k1":480.0,"cls":"Moderate","sand":0.153,"mob":0.0,"rate":null,"A":1.6,"n10":0,"slope":2.1,"sab":0.0,"dp":53.8,"prio":109,"stab":0.566,"safe":0,"line":"EW","drv":"sand"},[[45.3884,24.7471],[45.3384,24.7412],[45.2903,24.7365]]],[{"id":49,"k0":480.0,"k1":490.0,"cls":"Moderate","sand":0.275,"mob":0.0,"rate":null,"A":190.0,"n10":3,"slope":9.0,"sab":0.0,"dp":53.8,"prio":62,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand"},[[45.2903,24.7365],[45.2737,24.7348],[45.223,24.732],[45.192,24.7274]]],[{"id":50,"k0":490.0,"k1":500.0,"cls":"High","sand":0.758,"mob":0.0,"rate":null,"A":260.0,"n10":3,"slope":12.3,"sab":0.0,"dp":53.8,"prio":22,"stab":1.0,"safe":0,"line":"EW","drv":"sand"},[[45.192,24.7274],[45.1175,24.7158],[45.0943,24.7136]]],[{"id":51,"k0":500.0,"k1":510.0,"cls":"High","sand":0.258,"mob":0.0,"rate":null,"A":602.4,"n10":6,"slope":6.7,"sab":0.0,"dp":53.8,"prio":25,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[45.0943,24.7136],[45.0745,24.7116],[44.9963,24.7021]]],[{"id":52,"k0":510.0,"k1":520.0,"cls":"Moderate","sand":0.052,"mob":0.0,"rate":null,"A":77.8,"n10":2,"slope":4.5,"sab":0.001,"dp":51.1,"prio":99,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[44.9963,24.7021],[44.8984,24.6895]]],[{"id":53,"k0":520.0,"k1":530.0,"cls":"Moderate","sand":0.1,"mob":0.0,"rate":null,"A":61.1,"n10":8,"slope":4.2,"sab":0.001,"dp":51.1,"prio":70,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[44.8984,24.6895],[44.8003,24.6787]]],[{"id":54,"k0":530.0,"k1":540.0,"cls":"Moderate","sand":0.323,"mob":0.0,"rate":null,"A":61.1,"n10":1,"slope":12.7,"sab":0.0,"dp":53.1,"prio":84,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand"},[[44.8003,24.6787],[44.7495,24.6768],[44.7245,24.6705],[44.7026,24.6684]]],[{"id":55,"k0":540.0,"k1":550.0,"cls":"High","sand":0.012,"mob":0.0,"rate":null,"A":785.3,"n10":4,"slope":4.1,"sab":0.0,"dp":53.1,"prio":40,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[44.7026,24.6684],[44.6761,24.6639],[44.6429,24.66],[44.605,24.6543]]],[{"id":56,"k0":550.0,"k1":560.0,"cls":"Moderate","sand":0.006,"mob":0.0,"rate":null,"A":178.2,"n10":4,"slope":2.2,"sab":0.0,"dp":53.1,"prio":81,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[44.605,24.6543],[44.5076,24.6392]]],[{"id":57,"k0":560.0,"k1":570.0,"cls":"Low","sand":0.008,"mob":0.0,"rate":null,"A":3.0,"n10":0,"slope":1.3,"sab":0.0,"dp":61.6,"prio":120,"stab":1.0,"safe":1,"line":"EW","drv":"none"},[[44.5076,24.6392],[44.4193,24.6262],[44.41,24.6258]]],[{"id":58,"k0":570.0,"k1":580.0,"cls":"Low","sand":0.026,"mob":0.0,"rate":null,"A":5.0,"n10":0,"slope":11.3,"sab":0.0,"dp":61.6,"prio":114,"stab":1.0,"safe":0,"line":"EW","drv":"none"},[[44.41,24.6258],[44.3445,24.6227],[44.3304,24.6217],[44.3115,24.6192]]],[{"id":59,"k0":580.0,"k1":590.0,"cls":"Moderate","sand":0.016,"mob":0.0,"rate":null,"A":93.1,"n10":3,"slope":7.8,"sab":0.0,"dp":86.3,"prio":87,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[44.3115,24.6192],[44.2137,24.6065]]],[{"id":60,"k0":590.0,"k1":600.0,"cls":"Moderate","sand":0.003,"mob":0.0,"rate":null,"A":137.9,"n10":4,"slope":1.9,"sab":0.0,"dp":86.3,"prio":86,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[44.2137,24.6065],[44.1159,24.5941]]],[{"id":61,"k0":600.0,"k1":610.0,"cls":"Moderate","sand":0.021,"mob":0.0,"rate":null,"A":114.8,"n10":8,"slope":1.9,"sab":0.0,"dp":86.3,"prio":66,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[44.1159,24.5941],[44.0557,24.5868],[44.0186,24.5789]]],[{"id":62,"k0":610.0,"k1":620.0,"cls":"Very High","sand":0.05,"mob":0.0,"rate":null,"A":7967.7,"n10":4,"slope":11.7,"sab":0.0,"dp":74.6,"prio":5,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[44.0186,24.5789],[43.9823,24.5712],[43.9217,24.5621]]],[{"id":63,"k0":620.0,"k1":630.0,"cls":"Moderate","sand":0.03,"mob":0.0,"rate":null,"A":38.3,"n10":5,"slope":2.6,"sab":0.0,"dp":74.6,"prio":98,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[43.9217,24.5621],[43.8846,24.5563],[43.8242,24.548]]],[{"id":64,"k0":630.0,"k1":640.0,"cls":"Moderate","sand":0.015,"mob":0.0,"rate":null,"A":36.1,"n10":2,"slope":1.4,"sab":0.0,"dp":73.6,"prio":107,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[43.8242,24.548],[43.7267,24.5337]]],[{"id":65,"k0":640.0,"k1":650.0,"cls":"Moderate","sand":0.01,"mob":0.0,"rate":null,"A":91.9,"n10":5,"slope":10.4,"sab":0.0,"dp":73.6,"prio":72,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[43.7267,24.5337],[43.6672,24.5248],[43.6399,24.5201],[43.6293,24.5193]]],[{"id":66,"k0":650.0,"k1":660.0,"cls":"High","sand":0.009,"mob":0.0,"rate":null,"A":318.6,"n10":7,"slope":2.2,"sab":0.0,"dp":73.6,"prio":41,"stab":0.66,"safe":0,"line":"EW","drv":"flood"},[[43.6293,24.5193],[43.5907,24.5164],[43.5827,24.5183],[43.5739,24.5169],[43.5344,24.502]]],[{"id":67,"k0":660.0,"k1":670.0,"cls":"Moderate","sand":0.057,"mob":0.0,"rate":null,"A":49.8,"n10":9,"slope":6.1,"sab":0.0,"dp":87.5,"prio":65,"stab":0.752,"safe":0,"line":"EW","drv":"flood"},[[43.5344,24.502],[43.5287,24.5003],[43.4828,24.4905],[43.476,24.4911],[43.4376,24.4865]]],[{"id":68,"k0":670.0,"k1":680.0,"cls":"Low","sand":0.054,"mob":0.0,"rate":null,"A":2.8,"n10":0,"slope":9.2,"sab":0.0,"dp":87.5,"prio":118,"stab":1.0,"safe":0,"line":"EW","drv":"none"},[[43.4376,24.4865],[43.4012,24.4821],[43.3402,24.472]]],[{"id":69,"k0":680.0,"k1":690.0,"cls":"Low","sand":0.01,"mob":0.0,"rate":null,"A":25.0,"n10":2,"slope":9.5,"sab":0.0,"dp":92.7,"prio":110,"stab":0.92,"safe":1,"line":"EW","drv":"none"},[[43.3402,24.472],[43.3355,24.471],[43.3037,24.4689],[43.2429,24.4582]]],[{"id":70,"k0":690.0,"k1":700.0,"cls":"Low","sand":0.005,"mob":0.0,"rate":null,"A":20.1,"n10":3,"slope":3.4,"sab":0.0,"dp":92.7,"prio":111,"stab":1.0,"safe":1,"line":"EW","drv":"none"},[[43.2429,24.4582],[43.1987,24.4513],[43.1454,24.4443]]],[{"id":71,"k0":700.0,"k1":710.0,"cls":"Moderate","sand":0.015,"mob":0.0,"rate":null,"A":79.0,"n10":6,"slope":4.7,"sab":0.0,"dp":92.7,"prio":79,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[43.1454,24.4443],[43.0482,24.4292]]],[{"id":72,"k0":710.0,"k1":720.0,"cls":"Moderate","sand":0.049,"mob":0.0,"rate":null,"A":146.7,"n10":3,"slope":13.7,"sab":0.0,"dp":96.8,"prio":69,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[43.0482,24.4292],[43.009,24.4229],[42.9636,24.4183],[42.9506,24.4162]]],[{"id":73,"k0":720.0,"k1":730.0,"cls":"High","sand":0.51,"mob":0.0,"rate":null,"A":743.2,"n10":3,"slope":27.2,"sab":0.0,"dp":96.8,"prio":14,"stab":1.0,"safe":0,"line":"EW","drv":"flood+sand"},[[42.9506,24.4162],[42.9389,24.4144],[42.9182,24.4098],[42.8974,24.4071],[42.8547,24.3961]]],[{"id":74,"k0":730.0,"k1":740.0,"cls":"Moderate","sand":0.498,"mob":0.0,"rate":null,"A":31.5,"n10":2,"slope":10.3,"sab":0.0,"dp":93.1,"prio":75,"stab":0.529,"safe":0,"line":"EW","drv":"flood+sand"},[[42.8547,24.3961],[42.76,24.3709]]],[{"id":75,"k0":740.0,"k1":750.0,"cls":"Very High","sand":0.001,"mob":0.0,"rate":null,"A":1617.9,"n10":2,"slope":11.4,"sab":0.0,"dp":93.1,"prio":12,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[42.76,24.3709],[42.6653,24.3458]]],[{"id":76,"k0":750.0,"k1":760.0,"cls":"Low","sand":0.001,"mob":0.0,"rate":null,"A":5.2,"n10":0,"slope":7.1,"sab":0.0,"dp":93.1,"prio":117,"stab":1.0,"safe":1,"line":"EW","drv":"none"},[[42.6653,24.3458],[42.6466,24.3406],[42.6291,24.3381],[42.6091,24.3341],[42.5686,24.3289]]],[{"id":77,"k0":760.0,"k1":770.0,"cls":"Very High","sand":0.018,"mob":0.0,"rate":null,"A":2342.1,"n10":4,"slope":3.5,"sab":0.0,"dp":92.3,"prio":11,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[42.5686,24.3289],[42.4711,24.3163]]],[{"id":78,"k0":770.0,"k1":780.0,"cls":"Low","sand":0.034,"mob":0.0,"rate":null,"A":8.7,"n10":0,"slope":3.3,"sab":0.0,"dp":92.3,"prio":115,"stab":1.0,"safe":1,"line":"EW","drv":"none"},[[42.4711,24.3163],[42.435,24.3118],[42.3741,24.3005]]],[{"id":79,"k0":780.0,"k1":790.0,"cls":"Moderate","sand":0.002,"mob":0.0,"rate":null,"A":95.1,"n10":2,"slope":2.1,"sab":0.0,"dp":97.4,"prio":101,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[42.3741,24.3005],[42.3517,24.2964],[42.2785,24.2788]]],[{"id":80,"k0":790.0,"k1":800.0,"cls":"High","sand":0.002,"mob":0.0,"rate":null,"A":317.0,"n10":4,"slope":12.6,"sab":0.0,"dp":97.4,"prio":42,"stab":0.65,"safe":0,"line":"EW","drv":"flood"},[[42.2785,24.2788],[42.1832,24.2559]]],[{"id":81,"k0":800.0,"k1":810.0,"cls":"Very High","sand":0.0,"mob":0.0,"rate":null,"A":3385.4,"n10":2,"slope":16.7,"sab":0.0,"dp":97.4,"prio":10,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[42.1832,24.2559],[42.1803,24.2552],[42.0853,24.2466]]],[{"id":82,"k0":810.0,"k1":820.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":41.1,"n10":2,"slope":2.5,"sab":0.0,"dp":111.5,"prio":105,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[42.0853,24.2466],[41.9875,24.236]]],[{"id":83,"k0":820.0,"k1":830.0,"cls":"Low","sand":0.0,"mob":0.0,"rate":null,"A":12.1,"n10":1,"slope":7.1,"sab":0.0,"dp":111.5,"prio":113,"stab":1.0,"safe":1,"line":"EW","drv":"none"},[[41.9875,24.236],[41.9711,24.2341],[41.9276,24.2277],[41.9098,24.2262],[41.89,24.2234]]],[{"id":84,"k0":830.0,"k1":840.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":42.3,"n10":1,"slope":4.0,"sab":0.0,"dp":123.4,"prio":106,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[41.89,24.2234],[41.8187,24.2135],[41.7925,24.2109]]],[{"id":85,"k0":840.0,"k1":850.0,"cls":"High","sand":0.0,"mob":0.0,"rate":null,"A":672.9,"n10":1,"slope":11.3,"sab":0.001,"dp":123.4,"prio":44,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[41.7925,24.2109],[41.7484,24.2065],[41.7293,24.202],[41.6951,24.1986]]],[{"id":86,"k0":850.0,"k1":860.0,"cls":"High","sand":0.0,"mob":0.0,"rate":null,"A":410.1,"n10":2,"slope":10.4,"sab":0.0,"dp":123.4,"prio":46,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[41.6951,24.1986],[41.682,24.1973],[41.6707,24.1989],[41.5983,24.186]]],[{"id":87,"k0":860.0,"k1":870.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":247.5,"n10":2,"slope":5.5,"sab":0.0,"dp":130.1,"prio":82,"stab":0.938,"safe":0,"line":"EW","drv":"flood"},[[41.5983,24.186],[41.5017,24.1687]]],[{"id":88,"k0":870.0,"k1":880.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":131.0,"n10":5,"slope":3.7,"sab":0.0,"dp":130.1,"prio":78,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[41.5017,24.1687],[41.4136,24.1527],[41.405,24.1517]]],[{"id":89,"k0":880.0,"k1":890.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":105.1,"n10":2,"slope":4.7,"sab":0.0,"dp":126.3,"prio":96,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[41.405,24.1517],[41.3073,24.1409]]],[{"id":90,"k0":890.0,"k1":900.0,"cls":"High","sand":0.0,"mob":0.0,"rate":null,"A":530.0,"n10":1,"slope":7.0,"sab":0.0,"dp":126.3,"prio":51,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[41.3073,24.1409],[41.295,24.1395],[41.245,24.1285],[41.2111,24.1225]]],[{"id":91,"k0":900.0,"k1":910.0,"cls":"Very High","sand":0.0,"mob":0.0,"rate":null,"A":9086.2,"n10":3,"slope":2.6,"sab":0.0,"dp":126.3,"prio":9,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[41.2111,24.1225],[41.1139,24.1082]]],[{"id":92,"k0":910.0,"k1":920.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":220.6,"n10":1,"slope":2.7,"sab":0.001,"dp":113.0,"prio":91,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[41.1139,24.1082],[41.0548,24.0994],[41.0294,24.0967],[41.0167,24.0944]]],[{"id":93,"k0":920.0,"k1":930.0,"cls":"Very High","sand":0.0,"mob":0.0,"rate":null,"A":9848.9,"n10":2,"slope":12.0,"sab":0.0,"dp":113.0,"prio":8,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[41.0167,24.0944],[40.9974,24.0909],[40.9191,24.0836]]],[{"id":94,"k0":930.0,"k1":940.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":29.0,"n10":4,"slope":7.2,"sab":0.0,"dp":105.5,"prio":102,"stab":0.688,"safe":1,"line":"EW","drv":"flood"},[[40.9191,24.0836],[40.8224,24.0676]]],[{"id":95,"k0":940.0,"k1":950.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":85.2,"n10":4,"slope":2.7,"sab":0.0,"dp":105.5,"prio":90,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[40.8224,24.0676],[40.7256,24.0514]]],[{"id":96,"k0":950.0,"k1":960.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":26.7,"n10":2,"slope":16.4,"sab":0.0,"dp":105.5,"prio":100,"stab":0.778,"safe":0,"line":"EW","drv":"terrain"},[[40.7256,24.0514],[40.6731,24.0432],[40.6292,24.0339]]],[{"id":97,"k0":960.0,"k1":970.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":280.6,"n10":2,"slope":15.0,"sab":0.001,"dp":101.0,"prio":64,"stab":0.648,"safe":0,"line":"EW","drv":"flood+terrain"},[[40.6292,24.0339],[40.5317,24.0222]]],[{"id":98,"k0":970.0,"k1":980.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":280.6,"n10":3,"slope":1.8,"sab":0.0,"dp":101.0,"prio":80,"stab":0.648,"safe":0,"line":"EW","drv":"flood"},[[40.5317,24.0222],[40.4343,24.0098]]],[{"id":99,"k0":980.0,"k1":990.0,"cls":"Very High","sand":0.001,"mob":0.0,"rate":null,"A":15882.4,"n10":4,"slope":3.0,"sab":0.0,"dp":90.5,"prio":7,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[40.4343,24.0098],[40.3907,24.0046],[40.337,23.9972]]],[{"id":100,"k0":990.0,"k1":1000.0,"cls":"High","sand":0.005,"mob":0.0,"rate":null,"A":428.8,"n10":4,"slope":4.2,"sab":0.001,"dp":90.5,"prio":45,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[40.337,23.9972],[40.24,23.9828]]],[{"id":101,"k0":1000.0,"k1":1010.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":58.5,"n10":1,"slope":6.4,"sab":0.0,"dp":90.5,"prio":104,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[40.24,23.9828],[40.143,23.968]]],[{"id":102,"k0":1010.0,"k1":1020.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":272.9,"n10":7,"slope":8.2,"sab":0.0,"dp":88.9,"prio":57,"stab":0.715,"safe":0,"line":"EW","drv":"flood"},[[40.143,23.968],[40.1038,23.9622],[40.0458,23.955]]],[{"id":103,"k0":1020.0,"k1":1030.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":55.2,"n10":4,"slope":23.8,"sab":0.0,"dp":88.9,"prio":67,"stab":1.0,"safe":0,"line":"EW","drv":"flood+terrain"},[[40.0458,23.955],[39.9959,23.9478],[39.949,23.9396]]],[{"id":104,"k0":1030.0,"k1":1040.0,"cls":"Moderate","sand":0.0,"mob":0.0,"rate":null,"A":36.5,"n10":1,"slope":12.2,"sab":0.0,"dp":43.6,"prio":103,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[39.949,23.9396],[39.9102,23.9346],[39.8969,23.9321],[39.8531,23.921]]],[{"id":105,"k0":1040.0,"k1":1050.0,"cls":"Low","sand":0.0,"mob":0.0,"rate":null,"A":2.3,"n10":0,"slope":9.1,"sab":0.0,"dp":43.6,"prio":119,"stab":1.0,"safe":1,"line":"EW","drv":"none"},[[39.8531,23.921],[39.8446,23.919],[39.7604,23.8911]]],[{"id":106,"k0":1050.0,"k1":1060.0,"cls":"Very High","sand":0.007,"mob":0.0,"rate":null,"A":2228.4,"n10":3,"slope":31.4,"sab":0.001,"dp":43.6,"prio":4,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[39.7604,23.8911],[39.7443,23.8856],[39.726,23.8806],[39.7112,23.8787],[39.677,23.8895],[39.6662,23.8898]]],[{"id":107,"k0":1060.0,"k1":1070.0,"cls":"High","sand":0.006,"mob":0.0,"rate":null,"A":53.4,"n10":1,"slope":36.3,"sab":0.0,"dp":9.5,"prio":47,"stab":1.0,"safe":0,"line":"EW","drv":"terrain"},[[39.6662,23.8898],[39.6619,23.8899],[39.6545,23.8938],[39.6283,23.8943],[39.6238,23.8938],[39.6196,23.896],[39.6167,23.8985],[39.5942,23.9198],[39.5886,23.9226],[39.5841,23.9237],[39.5817,23.9231]]],[{"id":108,"k0":1070.0,"k1":1080.0,"cls":"High","sand":0.0,"mob":0.0,"rate":null,"A":112.8,"n10":13,"slope":32.0,"sab":0.0,"dp":9.5,"prio":15,"stab":1.0,"safe":0,"line":"EW","drv":"flood+terrain"},[[39.5817,23.9231],[39.5779,23.9205],[39.5746,23.9204],[39.568,23.9217],[39.5426,23.9181],[39.531,23.9156],[39.5214,23.9155],[39.5133,23.9175],[39.4977,23.9178],[39.4857,23.92]]],[{"id":109,"k0":1080.0,"k1":1090.0,"cls":"High","sand":0.0,"mob":0.0,"rate":null,"A":5.3,"n10":0,"slope":34.9,"sab":0.0,"dp":0.7,"prio":54,"stab":0.898,"safe":0,"line":"EW","drv":"terrain"},[[39.4857,23.92],[39.481,23.9209],[39.4624,23.9146],[39.4436,23.9107],[39.4378,23.9121],[39.4312,23.9107],[39.4196,23.9097],[39.3897,23.9091]]],[{"id":110,"k0":1090.0,"k1":1100.0,"cls":"High","sand":0.0,"mob":0.0,"rate":null,"A":54.4,"n10":7,"slope":38.8,"sab":0.0,"dp":0.7,"prio":24,"stab":1.0,"safe":0,"line":"EW","drv":"terrain"},[[39.3897,23.9091],[39.3724,23.9088],[39.3561,23.9123],[39.3364,23.9145],[39.313,23.9158],[39.2923,23.9183]]],[{"id":111,"k0":1100.0,"k1":1110.0,"cls":"High","sand":0.0,"mob":0.0,"rate":null,"A":54.9,"n10":4,"slope":46.5,"sab":0.0,"dp":0.7,"prio":30,"stab":1.0,"safe":0,"line":"EW","drv":"terrain"},[[39.2923,23.9183],[39.2839,23.9186],[39.274,23.9172],[39.2716,23.9174],[39.2386,23.9092],[39.2338,23.9102],[39.2298,23.9094],[39.2273,23.9082],[39.2099,23.9052],[39.1968,23.9019]]],[{"id":112,"k0":1110.0,"k1":1120.0,"cls":"High","sand":0.0,"mob":0.0,"rate":null,"A":309.0,"n10":9,"slope":32.3,"sab":0.0,"dp":0.4,"prio":16,"stab":0.909,"safe":0,"line":"EW","drv":"flood+terrain"},[[39.1968,23.9019],[39.1844,23.8987],[39.1782,23.8988],[39.1738,23.9002],[39.1623,23.8975],[39.1531,23.8984],[39.1491,23.8976],[39.145,23.8989],[39.1261,23.8974],[39.1146,23.8984],[39.1002,23.8979]]],[{"id":113,"k0":1120.0,"k1":1130.0,"cls":"High","sand":0.0,"mob":0.0,"rate":null,"A":50.7,"n10":8,"slope":37.1,"sab":0.0,"dp":0.4,"prio":23,"stab":1.0,"safe":0,"line":"EW","drv":"terrain"},[[39.1002,23.8979],[39.0951,23.8976],[39.0825,23.8955],[39.0599,23.8885],[39.0441,23.8861],[39.0282,23.8824],[39.0132,23.8826],[39.0044,23.8843]]],[{"id":114,"k0":1130.0,"k1":1140.0,"cls":"High","sand":0.0,"mob":0.0,"rate":null,"A":92.0,"n10":10,"slope":37.6,"sab":0.0,"dp":4.1,"prio":17,"stab":1.0,"safe":0,"line":"EW","drv":"flood+terrain"},[[39.0044,23.8843],[38.9883,23.8883],[38.9846,23.8903],[38.979,23.892],[38.9706,23.8933],[38.955,23.9],[38.9485,23.9022],[38.9209,23.9091],[38.9122,23.9137]]],[{"id":115,"k0":1140.0,"k1":1150.0,"cls":"Very High","sand":0.0,"mob":0.0,"rate":null,"A":2154.4,"n10":6,"slope":36.5,"sab":0.0,"dp":4.1,"prio":2,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[38.9122,23.9137],[38.907,23.9162],[38.8983,23.9185],[38.8905,23.9224],[38.8846,23.9234],[38.8757,23.9268],[38.8667,23.9285],[38.8574,23.9323],[38.819,23.9405]]],[{"id":116,"k0":1150.0,"k1":1160.0,"cls":"High","sand":0.004,"mob":0.0,"rate":null,"A":51.2,"n10":5,"slope":32.8,"sab":0.0,"dp":4.1,"prio":38,"stab":0.724,"safe":0,"line":"EW","drv":"terrain"},[[38.819,23.9405],[38.8058,23.9445],[38.7768,23.9514],[38.763,23.9531],[38.7576,23.9544],[38.755,23.954],[38.7252,23.9427]]],[{"id":117,"k0":1160.0,"k1":1170.0,"cls":"Moderate","sand":0.003,"mob":0.0,"rate":null,"A":193.8,"n10":5,"slope":17.5,"sab":0.0,"dp":33.7,"prio":58,"stab":1.0,"safe":0,"line":"EW","drv":"flood+terrain"},[[38.7252,23.9427],[38.7181,23.94],[38.7004,23.9361],[38.6834,23.9354],[38.6428,23.9293],[38.6334,23.9303],[38.6289,23.9317]]],[{"id":118,"k0":1170.0,"k1":1180.0,"cls":"High","sand":0.021,"mob":0.0,"rate":null,"A":798.7,"n10":2,"slope":21.0,"sab":0.0,"dp":33.7,"prio":33,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[38.6289,23.9317],[38.5935,23.9376],[38.5842,23.9407],[38.5335,23.9526]]],[{"id":119,"k0":1180.0,"k1":1190.0,"cls":"Moderate","sand":0.014,"mob":0.0,"rate":null,"A":35.1,"n10":1,"slope":29.2,"sab":0.0,"dp":33.7,"prio":85,"stab":0.572,"safe":0,"line":"EW","drv":"flood+terrain"},[[38.5335,23.9526],[38.5266,23.9521],[38.4877,23.9564],[38.4846,23.956],[38.4386,23.9713]]],[{"id":120,"k0":1190.0,"k1":1200.0,"cls":"Moderate","sand":0.001,"mob":0.0,"rate":null,"A":43.4,"n10":6,"slope":3.0,"sab":0.0,"dp":33.7,"prio":89,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[38.4386,23.9713],[38.3452,23.9994]]],[{"id":121,"k0":1200.0,"k1":1211.7,"cls":"Moderate","sand":0.001,"mob":0.0,"rate":null,"A":85.8,"n10":4,"slope":13.1,"sab":0.02,"dp":33.7,"prio":73,"stab":1.0,"safe":0,"line":"EW","drv":"flood"},[[38.3452,23.9994],[38.2974,24.0135],[38.2711,23.9828],[38.25,23.9758]]],[{"id":1,"k0":0.0,"k1":10.0,"cls":"Very High","sand":0.785,"mob":0.33,"rate":1.8,"A":0,"n10":0,"slope":22.7,"sab":0.0,"dp":42.9,"prio":24,"stab":0.49,"safe":0,"line":"SH","drv":"sand"},[[54.0395,22.5284],[54.0377,22.5271],[54.0358,22.527],[54.0255,22.5295],[54.0197,22.5318],[54.0077,22.5345],[54.0007,22.5388],[53.994,22.5414],[53.9903,22.5448],[53.9851,22.5469],[53.9793,22.5478],[53.9679,22.5527],[53.9496,22.5558]]],[{"id":2,"k0":10.0,"k1":20.0,"cls":"Very High","sand":0.841,"mob":0.83,"rate":2.1,"A":0,"n10":0,"slope":27.0,"sab":0.0,"dp":42.9,"prio":16,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.9496,22.5558],[53.9122,22.562],[53.8986,22.5694],[53.8854,22.5789],[53.884,22.5794],[53.8707,22.5768],[53.8656,22.5728],[53.861,22.571]]],[{"id":3,"k0":20.0,"k1":30.0,"cls":"Very High","sand":0.834,"mob":0.83,"rate":2.4,"A":0,"n10":0,"slope":18.8,"sab":0.0,"dp":44.5,"prio":21,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.861,22.571],[53.8464,22.5656],[53.8226,22.5726],[53.8103,22.5815],[53.7949,22.5804],[53.7726,22.5835],[53.7699,22.5843]]],[{"id":4,"k0":30.0,"k1":40.0,"cls":"Very High","sand":0.874,"mob":1.0,"rate":1.9,"A":0,"n10":0,"slope":24.3,"sab":0.0,"dp":46.1,"prio":14,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.7699,22.5843],[53.7635,22.5869],[53.7505,22.5964],[53.7258,22.6005],[53.7157,22.6057],[53.7057,22.609],[53.6991,22.6079],[53.6913,22.6081],[53.6799,22.6111]]],[{"id":5,"k0":40.0,"k1":50.0,"cls":"Very High","sand":0.936,"mob":0.67,"rate":1.7,"A":0,"n10":0,"slope":27.9,"sab":0.0,"dp":46.1,"prio":13,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.6799,22.6111],[53.6651,22.6149],[53.6515,22.6172],[53.6305,22.6232],[53.6087,22.6152],[53.6026,22.6148],[53.5991,22.616],[53.5881,22.6218]]],[{"id":6,"k0":50.0,"k1":60.0,"cls":"Very High","sand":0.99,"mob":0.83,"rate":2.2,"A":0,"n10":0,"slope":20.6,"sab":0.0,"dp":58.8,"prio":9,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.5881,22.6218],[53.5796,22.6265],[53.5634,22.6296],[53.5485,22.629],[53.5355,22.6354],[53.5275,22.6327],[53.5087,22.6353],[53.5032,22.6371],[53.497,22.6413]]],[{"id":7,"k0":60.0,"k1":70.0,"cls":"Very High","sand":0.997,"mob":1.0,"rate":2.7,"A":0,"n10":0,"slope":21.5,"sab":0.0,"dp":58.8,"prio":2,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.497,22.6413],[53.4771,22.655],[53.4592,22.6607],[53.4252,22.6643],[53.4061,22.6675]]],[{"id":8,"k0":70.0,"k1":80.0,"cls":"Very High","sand":0.97,"mob":1.0,"rate":2.5,"A":0,"n10":0,"slope":20.9,"sab":0.0,"dp":61.6,"prio":4,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.4061,22.6675],[53.3742,22.6744],[53.351,22.6761],[53.3444,22.6772],[53.3171,22.6851],[53.3113,22.6862]]],[{"id":9,"k0":80.0,"k1":90.0,"cls":"Very High","sand":0.95,"mob":1.0,"rate":2.2,"A":0,"n10":0,"slope":21.2,"sab":0.0,"dp":64.4,"prio":5,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.3113,22.6862],[53.3074,22.687],[53.271,22.6897],[53.2632,22.6917],[53.2506,22.6971],[53.2411,22.6999],[53.2227,22.7036],[53.2173,22.7061]]],[{"id":10,"k0":90.0,"k1":100.0,"cls":"Very High","sand":0.999,"mob":1.0,"rate":1.9,"A":0,"n10":0,"slope":13.5,"sab":0.0,"dp":64.4,"prio":10,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.2173,22.7061],[53.2139,22.7078],[53.1885,22.7152],[53.1838,22.7171],[53.178,22.718],[53.124,22.7311]]],[{"id":11,"k0":100.0,"k1":110.0,"cls":"Very High","sand":0.999,"mob":1.0,"rate":1.8,"A":0,"n10":0,"slope":13.9,"sab":0.0,"dp":68.4,"prio":8,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.124,22.7311],[53.1111,22.7352],[53.0993,22.737],[53.0846,22.742],[53.071,22.7445],[53.0516,22.7502],[53.0302,22.7545]]],[{"id":12,"k0":110.0,"k1":120.0,"cls":"Very High","sand":0.998,"mob":1.0,"rate":2.9,"A":0,"n10":0,"slope":17.7,"sab":0.0,"dp":68.4,"prio":3,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[53.0302,22.7545],[52.9535,22.7733],[52.9358,22.7766]]],[{"id":13,"k0":120.0,"k1":130.0,"cls":"Very High","sand":0.994,"mob":1.0,"rate":5.1,"A":0,"n10":0,"slope":20.2,"sab":0.0,"dp":70.4,"prio":1,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[52.9358,22.7766],[52.9057,22.7833],[52.8684,22.7907],[52.8412,22.7976]]],[{"id":14,"k0":130.0,"k1":140.0,"cls":"Very High","sand":0.972,"mob":1.0,"rate":6.3,"A":0,"n10":0,"slope":12.8,"sab":0.0,"dp":72.4,"prio":11,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[52.8412,22.7976],[52.8133,22.8036],[52.8061,22.804],[52.7862,22.8081],[52.7775,22.8115],[52.7711,22.8112],[52.7562,22.8153],[52.7466,22.8169]]],[{"id":15,"k0":140.0,"k1":150.0,"cls":"Very High","sand":0.927,"mob":1.0,"rate":7.6,"A":0,"n10":0,"slope":10.2,"sab":0.0,"dp":72.4,"prio":18,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[52.7466,22.8169],[52.7135,22.8226],[52.7027,22.8256],[52.6817,22.8295],[52.6669,22.8316],[52.6513,22.8352]]],[{"id":16,"k0":150.0,"k1":160.0,"cls":"Very High","sand":0.869,"mob":1.0,"rate":6.4,"A":0,"n10":0,"slope":8.7,"sab":0.0,"dp":73.9,"prio":20,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[52.6513,22.8352],[52.5758,22.8495],[52.5561,22.8542]]],[{"id":17,"k0":160.0,"k1":170.0,"cls":"Very High","sand":0.952,"mob":1.0,"rate":5.3,"A":0,"n10":0,"slope":13.2,"sab":0.001,"dp":73.9,"prio":12,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[52.5561,22.8542],[52.5393,22.8585],[52.529,22.8592],[52.5206,22.8627],[52.462,22.8767]]],[{"id":18,"k0":170.0,"k1":180.0,"cls":"Very High","sand":0.958,"mob":1.0,"rate":5.7,"A":0,"n10":0,"slope":11.1,"sab":0.0,"dp":75.6,"prio":15,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[52.462,22.8767],[52.4206,22.8866],[52.4133,22.8875],[52.4043,22.8904],[52.3677,22.8992]]],[{"id":19,"k0":180.0,"k1":190.0,"cls":"Very High","sand":0.927,"mob":1.0,"rate":5.5,"A":0,"n10":0,"slope":18.7,"sab":0.0,"dp":77.3,"prio":6,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[52.3677,22.8992],[52.3245,22.9094],[52.3188,22.909],[52.282,22.9189],[52.2732,22.9192]]],[{"id":20,"k0":190.0,"k1":200.0,"cls":"Very High","sand":0.944,"mob":1.0,"rate":4.2,"A":0,"n10":0,"slope":16.2,"sab":0.0,"dp":77.3,"prio":7,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[52.2732,22.9192],[52.2643,22.9209],[52.236,22.9283],[52.1997,22.9391],[52.1789,22.94]]],[{"id":21,"k0":200.0,"k1":210.0,"cls":"Very High","sand":0.929,"mob":1.0,"rate":5.3,"A":0,"n10":0,"slope":11.3,"sab":0.0,"dp":72.1,"prio":17,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[52.1789,22.94],[52.1528,22.9478],[52.1259,22.9522],[52.1015,22.9593],[52.0848,22.9627]]],[{"id":22,"k0":210.0,"k1":220.0,"cls":"Very High","sand":0.86,"mob":1.0,"rate":5.4,"A":0,"n10":0,"slope":10.5,"sab":0.001,"dp":72.1,"prio":19,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[52.0848,22.9627],[52.0719,22.965],[52.0613,22.9696],[52.0377,22.972],[51.9902,22.9829]]],[{"id":23,"k0":220.0,"k1":230.0,"cls":"Very High","sand":0.506,"mob":0.33,"rate":4.1,"A":0,"n10":0,"slope":4.2,"sab":0.036,"dp":68.3,"prio":29,"stab":0.264,"safe":0,"line":"SH","drv":"sand"},[[51.9902,22.9829],[51.9576,22.9904],[51.9426,22.992],[51.9275,22.9914],[51.915,22.9939],[51.8972,23.0003],[51.8953,23.0004]]],[{"id":24,"k0":230.0,"k1":240.0,"cls":"Very High","sand":0.651,"mob":1.0,"rate":5.2,"A":0,"n10":0,"slope":10.8,"sab":0.019,"dp":64.5,"prio":25,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[51.8953,23.0004],[51.8749,23.0003],[51.8638,23.0017],[51.8539,23.0075],[51.846,23.0148],[51.8366,23.03],[51.8314,23.0418],[51.8262,23.05]]],[{"id":25,"k0":240.0,"k1":250.0,"cls":"Moderate","sand":0.183,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":8.6,"sab":0.108,"dp":64.5,"prio":62,"stab":1.0,"safe":0,"line":"SH","drv":"sand+sabkha"},[[51.8262,23.05],[51.8188,23.0616],[51.8107,23.0714],[51.7758,23.1272]]],[{"id":26,"k0":250.0,"k1":260.0,"cls":"Moderate","sand":0.413,"mob":0.5,"rate":4.2,"A":0,"n10":0,"slope":8.9,"sab":0.0,"dp":68.5,"prio":53,"stab":0.933,"safe":0,"line":"SH","drv":"sand"},[[51.7758,23.1272],[51.726,23.2049]]],[{"id":27,"k0":260.0,"k1":270.0,"cls":"Moderate","sand":0.433,"mob":0.5,"rate":4.7,"A":0,"n10":0,"slope":6.1,"sab":0.0,"dp":68.5,"prio":57,"stab":0.832,"safe":0,"line":"SH","drv":"sand"},[[51.726,23.2049],[51.6763,23.2826]]],[{"id":28,"k0":270.0,"k1":280.0,"cls":"High","sand":0.565,"mob":0.17,"rate":4.7,"A":0,"n10":0,"slope":4.9,"sab":0.001,"dp":67.7,"prio":49,"stab":0.84,"safe":0,"line":"SH","drv":"sand"},[[51.6763,23.2826],[51.6266,23.3604]]],[{"id":29,"k0":280.0,"k1":290.0,"cls":"Moderate","sand":0.18,"mob":0.17,"rate":6.2,"A":0,"n10":0,"slope":4.9,"sab":0.0,"dp":66.9,"prio":63,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[51.6266,23.3604],[51.5769,23.4382]]],[{"id":30,"k0":290.0,"k1":300.0,"cls":"Moderate","sand":0.174,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":3.9,"sab":0.0,"dp":66.9,"prio":64,"stab":0.918,"safe":0,"line":"SH","drv":"sand"},[[51.5769,23.4382],[51.5272,23.516]]],[{"id":31,"k0":300.0,"k1":310.0,"cls":"Moderate","sand":0.268,"mob":0.17,"rate":6.6,"A":0,"n10":0,"slope":7.4,"sab":0.001,"dp":70.1,"prio":60,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[51.5272,23.516],[51.4774,23.5938]]],[{"id":32,"k0":310.0,"k1":320.0,"cls":"High","sand":0.501,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":7.7,"sab":0.005,"dp":70.1,"prio":50,"stab":0.508,"safe":0,"line":"SH","drv":"sand"},[[51.4774,23.5938],[51.4276,23.6716]]],[{"id":33,"k0":320.0,"k1":330.0,"cls":"Very High","sand":0.687,"mob":1.0,"rate":6.2,"A":0,"n10":0,"slope":5.5,"sab":0.0,"dp":71.1,"prio":27,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[51.4276,23.6716],[51.3778,23.7493]]],[{"id":34,"k0":330.0,"k1":340.0,"cls":"High","sand":0.604,"mob":0.17,"rate":6.3,"A":0,"n10":0,"slope":9.7,"sab":0.0,"dp":72.1,"prio":43,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[51.3778,23.7493],[51.3274,23.8269]]],[{"id":35,"k0":340.0,"k1":350.0,"cls":"Moderate","sand":0.423,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":12.3,"sab":0.0,"dp":72.1,"prio":54,"stab":0.87,"safe":0,"line":"SH","drv":"sand"},[[51.3274,23.8269],[51.3173,23.8407],[51.312,23.8463],[51.3064,23.856],[51.3008,23.8694],[51.2779,23.9044]]],[{"id":36,"k0":350.0,"k1":360.0,"cls":"Moderate","sand":0.498,"mob":0.5,"rate":9.7,"A":0,"n10":0,"slope":7.6,"sab":0.0,"dp":79.7,"prio":51,"stab":0.501,"safe":0,"line":"SH","drv":"sand"},[[51.2779,23.9044],[51.2272,23.9818]]],[{"id":37,"k0":360.0,"k1":370.0,"cls":"Very High","sand":0.622,"mob":0.33,"rate":7.3,"A":0,"n10":0,"slope":7.2,"sab":0.0,"dp":79.7,"prio":28,"stab":0.49,"safe":0,"line":"SH","drv":"sand"},[[51.2272,23.9818],[51.1764,24.059]]],[{"id":38,"k0":370.0,"k1":380.0,"cls":"High","sand":0.699,"mob":0.17,"rate":7.1,"A":0,"n10":0,"slope":8.9,"sab":0.031,"dp":88.9,"prio":34,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[51.1764,24.059],[51.1256,24.1364]]],[{"id":39,"k0":380.0,"k1":390.0,"cls":"High","sand":0.764,"mob":0.2,"rate":7.5,"A":0,"n10":0,"slope":9.6,"sab":0.002,"dp":98.1,"prio":33,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[51.1256,24.1364],[51.1239,24.1389],[51.1156,24.144],[51.0712,24.2107]]],[{"id":40,"k0":390.0,"k1":400.0,"cls":"High","sand":0.595,"mob":0.2,"rate":8.4,"A":0,"n10":0,"slope":9.5,"sab":0.033,"dp":98.1,"prio":39,"stab":0.982,"safe":0,"line":"SH","drv":"sand"},[[51.0712,24.2107],[51.0281,24.2769],[51.0201,24.2879]]],[{"id":41,"k0":400.0,"k1":410.0,"cls":"Moderate","sand":0.35,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":7.4,"sab":0.026,"dp":122.5,"prio":59,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[51.0201,24.2879],[50.9687,24.3649]]],[{"id":42,"k0":410.0,"k1":420.0,"cls":"Moderate","sand":0.26,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":6.5,"sab":0.137,"dp":122.5,"prio":61,"stab":0.733,"safe":0,"line":"SH","drv":"sand+sabkha"},[[50.9687,24.3649],[50.9172,24.442]]],[{"id":43,"k0":420.0,"k1":430.0,"cls":"High","sand":0.316,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":20.6,"sab":0.164,"dp":122.8,"prio":42,"stab":0.751,"safe":0,"line":"SH","drv":"sabkha"},[[50.9172,24.442],[50.8753,24.5053],[50.8611,24.515]]],[{"id":44,"k0":430.0,"k1":440.0,"cls":"High","sand":0.408,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":13.3,"sab":0.189,"dp":123.1,"prio":47,"stab":1.0,"safe":0,"line":"SH","drv":"sabkha"},[[50.8611,24.515],[50.7804,24.567]]],[{"id":45,"k0":440.0,"k1":450.0,"cls":"High","sand":0.575,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":13.3,"sab":0.037,"dp":123.1,"prio":35,"stab":0.879,"safe":0,"line":"SH","drv":"sand"},[[50.7804,24.567],[50.6992,24.6185]]],[{"id":46,"k0":450.0,"k1":460.0,"cls":"Moderate","sand":0.436,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":8.0,"sab":0.0,"dp":122.8,"prio":55,"stab":0.823,"safe":0,"line":"SH","drv":"sand"},[[50.6992,24.6185],[50.6245,24.6657],[50.6228,24.6727]]],[{"id":47,"k0":460.0,"k1":470.0,"cls":"Moderate","sand":0.479,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":11.0,"sab":0.0,"dp":122.8,"prio":52,"stab":0.591,"safe":0,"line":"SH","drv":"sand"},[[50.6228,24.6727],[50.6053,24.7616]]],[{"id":48,"k0":470.0,"k1":480.0,"cls":"High","sand":0.53,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":9.7,"sab":0.0,"dp":130.0,"prio":44,"stab":0.652,"safe":0,"line":"SH","drv":"sand"},[[50.6053,24.7616],[50.5902,24.834],[50.5855,24.85]]],[{"id":49,"k0":480.0,"k1":490.0,"cls":"High","sand":0.674,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":5.6,"sab":0.0,"dp":137.2,"prio":37,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[50.5855,24.85],[50.582,24.8621],[50.5561,24.9362]]],[{"id":50,"k0":490.0,"k1":500.0,"cls":"High","sand":0.747,"mob":0.17,"rate":10.2,"A":0,"n10":0,"slope":6.6,"sab":0.001,"dp":137.2,"prio":32,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[50.5561,24.9362],[50.5259,25.0222]]],[{"id":51,"k0":500.0,"k1":510.0,"cls":"High","sand":0.585,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":6.6,"sab":0.001,"dp":155.3,"prio":40,"stab":0.938,"safe":0,"line":"SH","drv":"sand"},[[50.5259,25.0222],[50.5099,25.0676],[50.5044,25.0781],[50.4868,25.1046]]],[{"id":52,"k0":510.0,"k1":520.0,"cls":"Moderate","sand":0.423,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":4.9,"sab":0.004,"dp":155.3,"prio":58,"stab":0.871,"safe":0,"line":"SH","drv":"sand"},[[50.4868,25.1046],[50.4355,25.1819]]],[{"id":53,"k0":520.0,"k1":530.0,"cls":"High","sand":0.534,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":7.7,"sab":0.001,"dp":133.9,"prio":46,"stab":0.667,"safe":0,"line":"SH","drv":"sand"},[[50.4355,25.1819],[50.3841,25.2591]]],[{"id":54,"k0":530.0,"k1":540.0,"cls":"High","sand":0.527,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":6.5,"sab":0.0,"dp":112.4,"prio":48,"stab":0.637,"safe":0,"line":"SH","drv":"sand"},[[50.3841,25.2591],[50.3326,25.3363]]],[{"id":55,"k0":540.0,"k1":550.0,"cls":"High","sand":0.623,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":7.8,"sab":0.002,"dp":112.4,"prio":41,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[50.3326,25.3363],[50.2811,25.4135]]],[{"id":56,"k0":550.0,"k1":560.0,"cls":"High","sand":0.683,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":6.8,"sab":0.001,"dp":122.6,"prio":36,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[50.2811,25.4135],[50.2295,25.4907]]],[{"id":57,"k0":560.0,"k1":570.0,"cls":"Very High","sand":0.765,"mob":0.33,"rate":6.6,"A":0,"n10":0,"slope":6.3,"sab":0.002,"dp":122.6,"prio":26,"stab":0.49,"safe":0,"line":"SH","drv":"sand"},[[50.2295,25.4907],[50.1777,25.5678]]],[{"id":58,"k0":570.0,"k1":580.0,"cls":"High","sand":0.861,"mob":0.17,"rate":5.7,"A":0,"n10":0,"slope":6.9,"sab":0.0,"dp":116.2,"prio":31,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[50.1777,25.5678],[50.1486,25.6111],[50.1249,25.6442]]],[{"id":59,"k0":580.0,"k1":590.0,"cls":"High","sand":0.729,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":6.1,"sab":0.0,"dp":109.7,"prio":38,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[50.1249,25.6442],[50.0706,25.7199]]],[{"id":60,"k0":590.0,"k1":600.0,"cls":"Moderate","sand":0.495,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":6.1,"sab":0.012,"dp":109.7,"prio":56,"stab":0.516,"safe":0,"line":"SH","drv":"sand"},[[50.0706,25.7199],[50.0387,25.7642],[50.0129,25.7934]]],[{"id":61,"k0":600.0,"k1":610.0,"cls":"Very High","sand":0.745,"mob":0.4,"rate":5.8,"A":0,"n10":0,"slope":17.7,"sab":0.014,"dp":109.7,"prio":22,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[50.0129,25.7934],[49.9913,25.8178],[49.9756,25.839],[49.9592,25.8538],[49.9539,25.8627],[49.9519,25.8643]]],[{"id":62,"k0":610.0,"k1":620.0,"cls":"High","sand":0.868,"mob":0.17,"rate":5.3,"A":0,"n10":0,"slope":16.0,"sab":0.0,"dp":109.7,"prio":30,"stab":1.0,"safe":0,"line":"SH","drv":"sand"},[[49.9519,25.8643],[49.9453,25.8689],[49.9139,25.8716],[49.8547,25.8793]]],[{"id":63,"k0":620.0,"k1":630.0,"cls":"Very High","sand":0.891,"mob":0.33,"rate":7.2,"A":0,"n10":0,"slope":10.5,"sab":0.001,"dp":105.2,"prio":23,"stab":0.49,"safe":0,"line":"SH","drv":"sand"},[[49.8547,25.8793],[49.7559,25.8917]]],[{"id":64,"k0":630.0,"k1":641.5,"cls":"High","sand":0.577,"mob":0.0,"rate":null,"A":0,"n10":0,"slope":8.8,"sab":0.005,"dp":100.8,"prio":45,"stab":0.885,"safe":0,"line":"SH","drv":"sand"},[[49.7559,25.8917],[49.7495,25.8926],[49.7133,25.9123],[49.7068,25.915],[49.7056,25.9139],[49.7034,25.9094],[49.7023,25.9087],[49.6901,25.9078],[49.6887,25.9083],[49.6872,25.9103],[49.6851,25.9111],[49.6796,25.9111],[49.6764,25.9137],[49.675,25.9137],[49.6731,25.9158],[49.6734,25.9171],[49.6699,25.9285],[49.6703,25.9306]]]]</script>
-<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
 <script>
+// Smooth scrolling. If the library cannot load, the page scrolls natively.
+try { window.lenis = new Lenis({ autoRaf: true, anchors: true }); } catch (e) {}
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
 {
+const $ = s => document.querySelector(s);
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const MOB = () => innerWidth <= 760;
-const D = JSON.parse(document.getElementById('data').textContent);
-const CL = {"Very High":["عالٍ جداً","#c0283a"],"High":["عالٍ","#ef8a62"],"Moderate":["متوسط","#f2c760"],"Low":["منخفض","#4fae62"]};
-const LN = {EW:"شرق-غرب",SH:"شيبة-بقيق"}, LEN = {EW:1212, SH:642};
-const HZ = {flood:"السيول",sand:"الرمال",terrain:"المنحدرات",sabkha:"السبخات",none:"لا يوجد خطر غالب"};
-const VAL = [[982,15882],[925,9849],[901,9086],[618,7968],[803,3385],[769,2342],[1052,2228],[1144,2154],[740,1618],[1056,1001]];
-const IMGS = [["wide.jpg",[26,8,66,38]],["backdrop3.jpg",[36,18.5,56.5,29.5]],["ch_west.webp",[38.0,23.4,41.6,24.6]],["ch_dahna.webp",[46.9,24.7,48.9,25.9]],["ch_sabk.webp",[50.3,23.9,51.4,25.0]],["ch_shay.webp",[51.4,22.1,54.4,23.6]]];
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const n0 = v => Number(v).toLocaleString('en-US',{maximumFractionDigits:0});
-const n1 = v => Number(v).toLocaleString('en-US',{maximumFractionDigits:1});
-const drvAr = d => d.split('+').map(x => HZ[x] || x).join(' و');
-const segs = D.map(([p, c], i) => ({i, p, c}));
-const colorExpr = ['match', ['get','cls'], 'Very High', CL['Very High'][1], 'High', CL.High[1], 'Moderate', CL.Moderate[1], CL.Low[1]];
-const lineCoords = ln => segs.filter(o => o.p.line === ln).sort((a, b) => a.p.k0 - b.p.k0).flatMap(o => o.c);
-const route = {EW: lineCoords('EW'), SH: lineCoords('SH')};
-const cum = {};
-for (const ln of ['EW','SH']) { const r = route[ln], c = [0]; for (let k = 1; k < r.length; k++) c.push(c[k-1] + Math.hypot((r[k][0]-r[k-1][0]) * Math.cos(r[k][1]*Math.PI/180), r[k][1]-r[k-1][1])); cum[ln] = c; }
-function atKm(ln, km){
-  const r = route[ln], c = cum[ln], t = Math.max(0, Math.min(1, km / LEN[ln])) * c[c.length-1];
-  let lo = 0, hi = c.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (c[m] < t) lo = m; else hi = m; }
-  const f = (t - c[lo]) / Math.max(c[hi] - c[lo], 1e-9); return [r[lo][0] + f*(r[hi][0]-r[lo][0]), r[lo][1] + f*(r[hi][1]-r[lo][1])];
-}
-const segFC = {type:'FeatureCollection', features: segs.map(o => ({type:'Feature', id:o.i, properties:{...o.p, idx:o.i}, geometry:{type:'LineString', coordinates:o.c}}))};
-const routeFC = {type:'FeatureCollection', features: ['EW','SH'].map(ln => ({type:'Feature', properties:{line:ln}, geometry:{type:'LineString', coordinates:route[ln]}}))};
-const valFC = {type:'FeatureCollection', features: VAL.map(([km, a]) => ({type:'Feature', properties:{km, a}, geometry:{type:'Point', coordinates:atKm('EW', km)}}))};
-const safeFC = {type:'FeatureCollection', features: segs.filter(o => o.p.safe).map(o => ({type:'Feature', properties:{idx:o.i, k0:o.p.k0, k1:o.p.k1}, geometry:{type:'Point', coordinates:o.c[Math.floor(o.c.length/2)]}}))};
-function baseStyle(){
-  const sources = {}, layers = [{id:'bg', type:'background', paint:{'background-color':'#1b2530'}}];
-  IMGS.forEach(([f, [w, s, e, n]], k) => {
-    sources['img' + k] = {type:'image', url:f, coordinates:[[w,n],[e,n],[e,s],[w,s]]};
-    layers.push({id:'img' + k, type:'raster', source:'img' + k, paint:{'raster-fade-duration':0, 'raster-contrast':0.06, 'raster-saturation':0.04}});
-  });
-  return {version:8, sources, layers};
-}
-function addData(map, opts = {}){
-  map.addSource('route', {type:'geojson', data:routeFC});
-  map.addSource('segs', {type:'geojson', data:segFC});
-  map.addSource('val', {type:'geojson', data:valFC});
-  map.addSource('safe', {type:'geojson', data:safeFC});
-  map.addLayer({id:'casing', type:'line', source:'route', layout:{'line-join':'round','line-cap':'round'}, paint:{'line-color':'#0e1318','line-opacity':0.6,'line-width':['interpolate',['linear'],['zoom'],4,5,8,11,10,16]}});
-  map.addLayer({id:'glow', type:'line', source:'segs', filter:['==',['get','cls'],'Very High'], layout:{'line-join':'round'}, paint:{'line-color':CL['Very High'][1],'line-opacity':0.35,'line-blur':6,'line-width':['interpolate',['linear'],['zoom'],4,8,8,18,10,26]}});
-  map.addLayer({id:'seg', type:'line', source:'segs', layout:{'line-join':'round','line-cap':'butt'}, paint:{'line-color':colorExpr,'line-color-transition':{duration:700},'line-width':['interpolate',['linear'],['zoom'],4,2.6,8,6,10,9]}});
-  map.addLayer({id:'val', type:'circle', source:'val', paint:{'circle-radius':['interpolate',['linear'],['zoom'],4,['+',3,['/',['sqrt',['get','a']],40]],9,['+',6,['/',['sqrt',['get','a']],12]]],'circle-color':'#3d8fd6','circle-stroke-color':'#fff','circle-stroke-width':1.5,'circle-opacity':opts.val ? 1 : 0,'circle-stroke-opacity':opts.val ? 1 : 0,'circle-opacity-transition':{duration:600},'circle-stroke-opacity-transition':{duration:600}}});
-  map.addLayer({id:'safe', type:'circle', source:'safe', paint:{'circle-radius':['interpolate',['linear'],['zoom'],4,6,9,11],'circle-color':'#1e8c4e','circle-stroke-color':'#fff','circle-stroke-width':2.5,'circle-opacity':0,'circle-stroke-opacity':0,'circle-opacity-transition':{duration:600},'circle-stroke-opacity-transition':{duration:600}}});
-}
+const small = innerWidth < 700;
+const lerp = (a, b, t) => a + (b - a) * t, clamp = (t, a = 0, b = 1) => Math.max(a, Math.min(b, t)), ss = t => t * t * (3 - 2 * t);
+const n0 = v => Number(v).toLocaleString('en-US', { maximumFractionDigits: 1 });
+const CLS = ['#6fb27a', '#f0c75e', '#ee8449', '#d2352b'], CLN = ['منخفض', 'متوسط', 'عالٍ', 'عالٍ جداً'];
+const CIX = { Low: 0, Moderate: 1, High: 2, 'Very High': 3 };
 
-// ---------- motion system ----------
-const G = window.gsap && window.ScrollTrigger && !RM;
-let lenis = null;
-if (window.gsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
-if (window.Lenis && !RM && matchMedia('(pointer:fine)').matches){
-  lenis = new Lenis({lerp:0.09, smoothWheel:true});
-  if (window.gsap){ lenis.on('scroll', () => window.ScrollTrigger && ScrollTrigger.update()); gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0); }
-  else { const raf = t => { lenis.raf(t); requestAnimationFrame(raf); }; requestAnimationFrame(raf); }
+// ---------------------------------------------------------------- loading, with a true percentage of bytes
+const SIZES = {"dahna.jpg": 562702, "dahna_d.png": 37934, "dahna_h.png": 472338, "overview.jpg": 1324515, "overview_h.png": 1452835, "sabkha.jpg": 655493, "sabkha_d.png": 34389, "sabkha_h.png": 384466, "shaybah.jpg": 712349, "shaybah_d.png": 58337, "shaybah_h.png": 507843, "slope.jpg": 722126, "slope_d.png": 1151703, "slope_h.png": 945963, "valley.jpg": 645388, "valley_d.png": 651369, "valley_h.png": 318690};
+const STN = ['dahna', 'shaybah', 'valley', 'slope', 'sabkha'];
+const total = Object.values(SIZES).reduce((a, b) => a + b, 0); let got = 0;
+const show = () => { $('#lp').textContent = Math.min(99, Math.round(got / total * 100)) + '%'; };
+async function grab(url) {
+  const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status);
+  if (!r.body) { const b = await r.blob(); got += SIZES[url] || 0; show(); return b; }
+  const rd = r.body.getReader(), parts = [];
+  for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length; show(); }
+  return new Blob(parts, { type: url.endsWith('.jpg') ? 'image/jpeg' : 'image/png' });
 }
-const goTo = t => lenis ? lenis.scrollTo(t, {duration:1.6, easing: x => 1 - Math.pow(1 - x, 4)}) : t.scrollIntoView({behavior: RM ? 'auto' : 'smooth'});
-document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (!t) return; e.preventDefault(); goTo(t); }));
-const split = el => { const words = el.textContent.trim().split(/\s+/); el.innerHTML = words.map(w => `<span class="w"><span>${esc(w)}</span></span>`).join(' '); return el.querySelectorAll('.w>span'); };
-if (G){
-  const hw = split(document.getElementById('h1'));
-  gsap.timeline({defaults:{ease:'expo.out'}})
-    .from('#heroimg', {scale:1.14, duration:2.8, ease:'power3.out'}, 0)
-    .from('.hero .top', {y:-16, opacity:0, duration:0.9}, 0.2)
-    .from(hw, {yPercent:110, duration:1.2, stagger:0.06}, 0.3)
-    .from('.hero .lead', {y:24, opacity:0, filter:'blur(6px)', duration:1.1, clearProps:'filter'}, 0.75)
-    .from('.hero .acts .btn', {y:20, opacity:0, duration:0.9, stagger:0.08}, 0.9)
-    .from('.cue', {opacity:0, duration:0.8}, 1.3);
-  gsap.to('.hero .body .wrap', {yPercent:-30, opacity:0, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
-  gsap.to('#heroimg', {scale:1.18, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
-  gsap.to('.cue', {opacity:0, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'20% top', scrub:true}});
-}
+const img = b => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = URL.createObjectURL(b); });
+const loadAll = async names => { const out = {}; await Promise.all(names.map(async n => { out[n] = await img(await grab(n)); })); return out; };
 
-// ---------- story: camera chapters (Mapbox storytelling pattern) ----------
-const CH = [
-  {name:'الخطان', cam:{center:[46.3,24.3], zoom:5.25, pitch:38, bearing:-6}, focus:o => true, range:null},
-  {name:'الدهناء', cam:{center:[47.95,25.27], zoom:8.55, pitch:58, bearing:28}, focus:o => o.p.line === 'EW' && o.p.k0 >= 150 && o.p.k0 < 260, range:['EW',150,260]},
-  {name:'الحجاز', cam:{center:[39.75,24.02], zoom:7.35, pitch:55, bearing:-22}, focus:o => o.p.line === 'EW' && o.p.k0 >= 890, range:['EW',890,1212], val:true},
-  {name:'شيبة', cam:{center:[52.9,22.83], zoom:7.6, pitch:58, bearing:38}, focus:o => o.p.line === 'SH' && o.p.k0 < 250, range:['SH',0,250]},
-  {name:'السبخات', cam:{center:[50.85,24.46], zoom:9.0, pitch:50, bearing:12}, focus:o => o.p.line === 'SH' && o.p.k0 >= 400 && o.p.k0 < 450, range:['SH',400,450]},
-  {name:'الأماكن الآمنة', cam:{center:[44.2,24.75], zoom:5.6, pitch:24, bearing:0}, focus:o => o.p.line === 'EW' && !!o.p.safe, range:null, safe:true},
-];
-document.getElementById('railol').innerHTML = CH.map((c, i) => `<li data-r="${i}"><b>${i+1}</b><span>${esc(c.name)}</span></li>`).join('');
-const mini = ln => { const el = document.getElementById('m' + ln); el.innerHTML = segs.filter(o => o.p.line === ln).sort((a, b) => b.p.k0 - a.p.k0).map(o => `<s data-k="${o.p.k0}" style="--w:${o.p.k1 - o.p.k0};--c:${CL[o.p.cls][1]}"></s>`).join('') + '<em></em>'; };
-mini('EW'); mini('SH');
-const startCam = {center:[45.5,23.6], zoom:3.4, pitch:0, bearing:0};
-const sm = new maplibregl.Map({container:'smap', style:baseStyle(), ...startCam, interactive:false, attributionControl:{compact:true, customAttribution:'Esri World Imagery'}, fadeDuration:0, maxPitch:70, renderWorldCopies:false});
-let drawKm = {EW: RM ? 1212 : 0, SH: RM ? 642 : 0}, cur = -1, ready = false, counted = false;
-const pad = () => MOB() ? {top:60, bottom: innerHeight * 0.5, left:20, right:20} : {top:40, bottom:90, left:120, right: Math.min(520, innerWidth * 0.42)};
-function setDraw(){
-  if (!ready) return;
-  sm.setFilter('seg', ['any', ['all',['==',['get','line'],'EW'],['<',['get','k0'],drawKm.EW]], ['all',['==',['get','line'],'SH'],['<',['get','k0'],drawKm.SH]]]);
-  sm.setFilter('glow', ['all', ['==',['get','cls'],'Very High'], ['any', ['all',['==',['get','line'],'EW'],['<',['get','k0'],drawKm.EW]], ['all',['==',['get','line'],'SH'],['<',['get','k0'],drawKm.SH]]]]);
-  const head = {type:'FeatureCollection', features: ['EW','SH'].filter(l => drawKm[l] > 0 && drawKm[l] < LEN[l]).map(l => ({type:'Feature', properties:{}, geometry:{type:'Point', coordinates:atKm(l, drawKm[l])}}))};
-  sm.getSource('head') && sm.getSource('head').setData(head);
-  ['EW','SH'].forEach(l => document.querySelectorAll('#m' + l + ' s').forEach(s => s.classList.toggle('v', +s.dataset.k < drawKm[l])));
-}
-function hud(i){
-  const el = document.getElementById('hudkm');
-  if (i === 0) { el.innerHTML = `كيلو ${n0(Math.min(drawKm.EW, 1212))}<small>شرق-غرب، وشيبة كيلو ${n0(Math.min(drawKm.SH, 642))}</small>`; return; }
-  const c = CH[i];
-  if (c.range) el.innerHTML = `من كيلو ${n0(c.range[1])} إلى ${n0(Math.min(c.range[2], LEN[c.range[0]]))}<small>${esc(LN[c.range[0]])}</small>`;
-  else el.innerHTML = `10 قطاعات آمنة<small>شرق-غرب</small>`;
-  ['EW','SH'].forEach(l => { const em = document.querySelector('#m' + l + ' em'), row = document.getElementById('m' + l);
-    if (c.range && c.range[0] === l) { const L = LEN[l], a = c.range[1] / L, b = Math.min(c.range[2], L) / L; em.style.right = (a * 100) + '%'; em.style.left = ''; em.style.width = ((b - a) * 100) + '%'; em.style.opacity = 1; }
-    else em.style.opacity = 0; });
-}
-function chapter(i){
-  if (i === cur || !ready) return; cur = i;
-  const c = CH[i];
-  if (i > 0 && (drawKm.EW < 1212 || drawKm.SH < 642)) { drawKm = {EW:1212, SH:642}; setDraw(); }
-  const inFocus = ['any', ...segs.filter(c.focus).map(o => ['==', ['get','idx'], o.i])];
-  sm.setPaintProperty('seg', 'line-color', i === 0 ? colorExpr : ['case', inFocus, colorExpr, '#9aa2a9']);
-  sm.setPaintProperty('seg', 'line-opacity', i === 0 ? 1 : ['case', inFocus, 1, 0.55]);
-  sm.setPaintProperty('glow', 'line-opacity', i === 0 ? 0.35 : ['case', inFocus, 0.45, 0]);
-  sm.setPaintProperty('val', 'circle-opacity', c.val ? 1 : 0); sm.setPaintProperty('val', 'circle-stroke-opacity', c.val ? 1 : 0);
-  sm.setPaintProperty('safe', 'circle-opacity', c.safe ? 1 : 0); sm.setPaintProperty('safe', 'circle-stroke-opacity', c.safe ? 1 : 0);
-  document.querySelectorAll('.rail li').forEach(li => { const r = +li.dataset.r; li.classList.toggle('on', r === i); li.classList.toggle('done', r < i); });
-  if (RM) sm.jumpTo({...c.cam, padding:pad()}); else sm.flyTo({...c.cam, padding:pad(), duration: i === 0 ? 3200 : 3000, curve:1.5, essential:true});
-  hud(i);
-  if (i === 0 && G && !counted) { counted = true; document.querySelectorAll('.box .nums b').forEach(b => { const t = b.textContent, n = +b.dataset.n, o = {v:0}; gsap.to(o, {v:n, duration:1.8, ease:'power3.out', onUpdate:() => b.textContent = t.replace(/[\d,]+/, Math.round(o.v).toLocaleString('en-US'))}); }); }
-}
-sm.on('load', () => {
-  addData(sm, {val:false});
-  sm.addSource('head', {type:'geojson', data:{type:'FeatureCollection', features:[]}});
-  sm.addLayer({id:'head-halo', type:'circle', source:'head', paint:{'circle-radius':16,'circle-color':'#ffffff','circle-opacity':0.18}});
-  sm.addLayer({id:'head', type:'circle', source:'head', paint:{'circle-radius':6,'circle-color':'#ffffff','circle-stroke-color':'#e0782e','circle-stroke-width':3}});
-  ready = true; setDraw();
-  const chs = [...document.querySelectorAll('.ch')];
-  if (window.ScrollTrigger) {
-    chs.forEach((ch, i) => ScrollTrigger.create({trigger:ch, start:'top 55%', end:'bottom 55%', onToggle: s => s.isActive && chapter(i)}));
-    ScrollTrigger.create({trigger:chs[0], start:'top 40%', end:'bottom 70%', scrub:true, onUpdate: s => { if (RM) return; drawKm = {EW: 1212 * Math.min(1, s.progress * 1.15), SH: 642 * Math.min(1, s.progress * 1.15)}; setDraw(); if (cur === 0) hud(0); }});
-    ScrollTrigger.refresh();
-  } else {
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) chapter(+e.target.dataset.ch); }), {rootMargin:'-45% 0px -45% 0px'});
-    chs.forEach(el => io.observe(el)); drawKm = {EW:1212, SH:642}; setDraw();
+let D, IM;
+try {
+  D = await (await fetch('data.json')).json();
+  IM = await loadAll(Object.keys(SIZES));
+} catch (e) { $('#lp').textContent = '!'; $('#lm').textContent = 'تعذّر تحميل التضاريس. حدّث الصفحة وحاول مرة ثانية.'; throw e; }
+
+// ---------------------------------------------------------------- renderer
+const renderer = new THREE.WebGLRenderer({ canvas: $('#gl'), antialias: true, alpha: true, powerPreference: 'high-performance' });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+const camera = new THREE.PerspectiveCamera(42, 1, 0.05, 300);
+const T = { value: 0 }, FOG = { value: new THREE.Color() }, FN = { value: 10 }, FF = { value: 60 };
+const tex = (i, srgb) => { const t = new THREE.Texture(i); t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.anisotropy = 8; t.needsUpdate = true; return t; };
+
+const VERT = `varying vec2 vUv; varying float vD; varying vec3 vP;
+void main(){ vUv = uv; vP = position; vec4 mv = modelViewMatrix * vec4(position, 1.); vD = -mv.z; gl_Position = projectionMatrix * mv; }`;
+const FRAG = `uniform sampler2D uBase, uData; uniform float uTime, uFlow, uSand, uSalt, uSteep, uDim, uFN, uFF, uNight; uniform vec3 uFog;
+varying vec2 vUv; varying float vD; varying vec3 vP;
+float hash(vec2 p){ return fract(sin(dot(p, vec2(41.3, 289.1))) * 43758.5); }
+float noise(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y); }
+void main(){
+  vec3 col = texture2D(uBase, vUv).rgb;
+  vec3 d = texture2D(uData, vUv).rgb;                       // R: distance downstream, G: channel strength, B: theme layer
+  float g = dot(col, vec3(.3,.59,.11));
+  col = mix(col, vec3(pow(g,1.25)) * vec3(.17,.27,.42), uNight);      // night grade for the kingdom map
+  col *= 1. - uDim * .55;
+  float inside = step(.12, d.b);
+  col = mix(col, col * vec3(1.10,.97,.80) + vec3(.02,.01,0.), uSand * smoothstep(.5,.75,d.b));
+  col = mix(col * (1. - .35*uSalt*(1.-smoothstep(.86,.95,d.b))), vec3(.93,.95,.90), uSalt * .78 * smoothstep(.86,.95,d.b));
+  float s = d.b * 60.;
+  vec3 sc = mix(vec3(.94,.64,.29), vec3(.85,.26,.18), smoothstep(27.,31.,s));
+  col = mix(col, sc * (.35 + 1.1*g), uSteep * smoothstep(13.,16.,s) * .86);
+  if (uFlow > 0.) {
+    float ph = fract(d.r * PATH + uTime * .32);
+    float pulse = smoothstep(.55,.97,ph) * (1. - smoothstep(.97,1.,ph));
+    vec3 w = vec3(.36,.74,.98);
+    col = mix(col, w * .8, uFlow * d.g * .62);
+    col += w * pulse * d.g * uFlow * 1.35;
   }
-});
-if (G){
-  gsap.to('#railfill', {scaleY:1, ease:'none', scrollTrigger:{trigger:'.chapters', start:'top top', end:'bottom bottom', scrub:true}});
-  document.querySelectorAll('.ch').forEach((ch, i, all) => {
-    if (i === 0) return;
-    const box = ch.querySelector('.box');
-    const t = gsap.timeline({scrollTrigger:{trigger:ch, start:'top bottom', end:'bottom top', scrub:0.6}});
-    t.fromTo(box, {y:140, opacity:0, scale:0.96, filter:'blur(10px)'}, {y:0, opacity:1, scale:1, filter:'blur(0px)', ease:'power3.out', duration:0.35}).to(box, {y:0, duration:0.3});
-    if (i < all.length - 1) t.to(box, {y:-140, opacity:0, scale:0.96, filter:'blur(10px)', ease:'power2.in', duration:0.35}); else t.to(box, {y:-40, duration:0.35});
-  });
-  gsap.fromTo('.ch:first-child .box', {y:60, opacity:0, filter:'blur(8px)'}, {y:0, opacity:1, filter:'blur(0px)', ease:'power3.out', scrollTrigger:{trigger:'.ch:first-child', start:'top 90%', end:'top 45%', scrub:0.6}});
-  gsap.to('.ch:first-child .box', {y:-120, opacity:0, ease:'power2.in', scrollTrigger:{trigger:'.ch:first-child', start:'bottom 70%', end:'bottom 30%', scrub:0.6}});
+  col = mix(col, uFog, smoothstep(uFN, uFF, vD));
+  vec2 e = min(vUv, 1. - vUv); float n = noise(vUv * 9.) * .07 + noise(vUv * 31.) * .025;
+  float a = smoothstep(.015 + n, .17 + n, min(e.x, e.y * .9));
+  gl_FragColor = vec4(col, a);
+  #include <colorspace_fragment>
+}`;
+
+// ---------------------------------------------------------------- one scene per station, plus the kingdom map
+const blank = (() => { const c = document.createElement('canvas'); c.width = c.height = 2; const t = new THREE.CanvasTexture(c); return t; })();
+function heights(im) {
+  const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const x = c.getContext('2d', { willReadFrequently: true });
+  x.drawImage(im, 0, 0); const p = x.getImageData(0, 0, c.width, c.height).data, a = new Float32Array(c.width * c.height);
+  for (let i = 0; i < a.length; i++) a[i] = (p[i * 4] * 256 + p[i * 4 + 1]) / 10;   // decimetres in two channels -> metres
+  return { a, w: c.width, h: c.height };
+}
+function makeScene(name, W, H, yk, base, data, path) {
+  const hm = heights(base.h), scene = new THREE.Scene();
+  const at = (x, z) => {
+    const c = clamp((x / W + .5) * hm.w - .5, 0, hm.w - 1.001), r = clamp((z / H + .5) * hm.h - .5, 0, hm.h - 1.001), i = c | 0, j = r | 0, u = c - i, v = r - j, k = j * hm.w + i;
+    return ((hm.a[k] * (1 - u) + hm.a[k + 1] * u) * (1 - v) + (hm.a[k + hm.w] * (1 - u) + hm.a[k + hm.w + 1] * u) * v) * yk;
+  };
+  const sx = small ? 240 : 500, geo = new THREE.PlaneGeometry(W, H, sx, Math.round(sx * H / W)); geo.rotateX(-Math.PI / 2);
+  const p = geo.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, at(p.getX(i), p.getZ(i)));
+  const U = { uBase: { value: tex(base.i, true) }, uData: { value: data ? tex(data, false) : blank }, uTime: T, uFog: FOG, uFN: FN, uFF: FF, uFlow: { value: 0 }, uSand: { value: 0 }, uSalt: { value: 0 }, uSteep: { value: 0 }, uDim: { value: 0 }, uNight: { value: 0 } };
+  scene.add(new THREE.Mesh(geo, new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: FRAG.replace('PATH', (path / 7).toFixed(2)), transparent: true })));
+  return { name, W, H, at, U, scene, ribbons: [] };
+}
+// The pipeline: a ribbon lying on the terrain, one colour per sector
+function ribbon(S, segs, half, step, lift) {
+  const P = [], pos = [], off = [], side = [], dist = [], col = [], idx = [], rng = [], c = new THREE.Color();
+  let L = 0;
+  segs.forEach(s => { const q = s.p, L0 = L; for (let i = 0; i < q.length - 1; i++) { const l = Math.hypot(q[i + 1][0] - q[i][0], q[i + 1][1] - q[i][1]), n = Math.max(1, Math.ceil(l / step));
+    for (let k = 0; k <= n; k++) { if (k === n && i < q.length - 2) continue; P.push([lerp(q[i][0], q[i + 1][0], k / n), lerp(q[i][1], q[i + 1][1], k / n), L + l * k / n, s.c]); } L += l; } rng.push([L0, L]); });
+  P.forEach((a, i) => { const b = P[Math.max(0, i - 2)], e = P[Math.min(P.length - 1, i + 2)]; let tx = e[0] - b[0], tz = e[1] - b[1]; const l = Math.hypot(tx, tz) || 1; tx /= l; tz /= l;
+    c.set(CLS[CIX[a[3]]]);
+    for (const sd of [-1, 0, 1]) { pos.push(a[0], S.at(a[0], a[1]) + lift, a[1]); off.push(-tz * sd, tx * sd); side.push(sd); dist.push(a[2] / L); col.push(c.r, c.g, c.b); }
+    if (i) { const o = (i - 1) * 3; for (const j of [0, 1]) idx.push(o + j, o + j + 1, o + j + 3, o + j + 1, o + j + 4, o + j + 3); } });
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('off', new THREE.Float32BufferAttribute(off, 2)); g.setAttribute('side', new THREE.Float32BufferAttribute(side, 1)); g.setAttribute('dist', new THREE.Float32BufferAttribute(dist, 1)); g.setAttribute('col', new THREE.Float32BufferAttribute(col, 3)); g.setIndex(idx);
+  const U = { uP: { value: 1 }, uC: { value: 0 }, uTime: T, uOp: { value: 1 }, uFog: FOG, uFN: FN, uFF: FF, uSel: { value: new THREE.Vector2(-1, -1) }, uW: { value: half } };
+  const m = new THREE.Mesh(g, new THREE.ShaderMaterial({ uniforms: U, transparent: true, depthWrite: false, side: THREE.DoubleSide,
+    vertexShader: `attribute float side, dist; attribute vec2 off; attribute vec3 col; uniform float uW; uniform vec2 uSel; varying float vK; varying float vS, vL, vD; varying vec3 vC; void main(){ vS = side; vL = dist; vC = col; vK = step(uSel.x, dist) * step(dist, uSel.y); vec4 mv = modelViewMatrix * vec4(position,1.); vD = -mv.z; float w = uW * vD * (1. + vK * .9); mv = modelViewMatrix * vec4(position.x + off.x * w, position.y, position.z + off.y * w, 1.); gl_Position = projectionMatrix * mv; gl_Position.z -= .0045 * gl_Position.w; }`,
+    fragmentShader: `uniform float uP, uC, uTime, uOp, uFN, uFF; uniform vec3 uFog; varying float vS, vL, vD, vK; varying vec3 vC;
+      void main(){ if (vL > uP) discard; float s = abs(vS); float core = 1. - smoothstep(.26,.40,s), halo = pow(1. - s, 2.2);
+        vec3 c = mix(vec3(1.,.86,.60), vC, uC); float head = smoothstep(uP - .05, uP, vL) * step(uP, .999);
+        vec3 k = c * (core * .88 + halo * .42) + vec3(1.,.95,.85) * head * (core + halo);
+        float a = clamp(core + halo * .35 + head * halo + vK * halo, 0., 1.) * uOp * (1. - smoothstep(uFN * 1.2, uFF, vD));
+        gl_FragColor = vec4(k, a);
+        #include <colorspace_fragment>
+      }` }));
+  m.renderOrder = 2; S.scene.add(m); const R = { U, segs, rng: rng.map(r => [r[0] / L, r[1] / L]) }; S.ribbons.push(R); return R;
+}
+// Sand streaks: drift along the measured dune direction (azimuth in degrees), only where the sand layer says sand
+function streaks(S, dataImg, az) {
+  const c = document.createElement('canvas'); c.width = 500; c.height = 350; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(dataImg, 0, 0, 500, 350); const px = x.getImageData(0, 0, 500, 350).data;
+  const sand = (a, b) => { const i = clamp((a / S.W + .5) * 500 | 0, 0, 499), j = clamp((b / S.H + .5) * 350 | 0, 0, 349); return px[(j * 500 + i) * 4 + 2] > 150 ? 1 : 0; };
+  const N = small ? 1600 : 4200, r = az * Math.PI / 180, dx = Math.sin(r), dz = -Math.cos(r), pt = [];
+  for (let i = 0; i < N; i++) pt.push([(Math.random() - .5) * S.W * .8, (Math.random() - .5) * S.H * .8, .5 + Math.random(), .18 + Math.random() * .4]);
+  const pos = new Float32Array(N * 6), al = new Float32Array(N * 2), g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('al', new THREE.BufferAttribute(al, 1));
+  const U = { uO: { value: 0 } }; const m = new THREE.LineSegments(g, new THREE.ShaderMaterial({ uniforms: U, transparent: true, depthWrite: false, vertexShader: `attribute float al; varying float a; void main(){ a = al; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }`, fragmentShader: `uniform float uO; varying float a; void main(){ gl_FragColor = vec4(1.,.95,.82, a * uO); }` }));
+  m.frustumCulled = false; m.renderOrder = 1; S.scene.add(m);
+  S.wind = { U, step(dt) { for (let i = 0; i < N; i++) { const q = pt[i]; q[0] += dx * q[2] * dt; q[1] += dz * q[2] * dt;
+      if (Math.abs(q[0]) > S.W * .4 || Math.abs(q[1]) > S.H * .4) { q[0] = (Math.random() - .5) * S.W * .8 - dx * 2; q[1] = (Math.random() - .5) * S.H * .8 - dz * 2; }
+      const ex = q[0] + dx * q[3], ez = q[1] + dz * q[3], o = i * 6; pos[o] = q[0]; pos[o + 1] = S.at(q[0], q[1]) + .035; pos[o + 2] = q[1]; pos[o + 3] = ex; pos[o + 4] = S.at(ex, ez) + .035; pos[o + 5] = ez;
+      const on = sand(q[0], q[1]); al[i * 2] = 0; al[i * 2 + 1] = on * .8; } g.attributes.position.needsUpdate = true; g.attributes.al.needsUpdate = true; } };
+  S.wind.step(0);
 }
 
-// ---------- explorer ----------
-const st = {line:"all", cls:new Set(Object.keys(CL)), val:true, safe:false, sel:null};
-const xm = new maplibregl.Map({container:'xmap', style:baseStyle(), center:[46.2,24.3], zoom:4.6, pitch:0, maxZoom:10.5, minZoom:3.5, dragRotate:true, attributionControl:{compact:true, customAttribution:'Esri World Imagery'}, fadeDuration:0, renderWorldCopies:false, cooperativeGestures:false});
-xm.addControl(new maplibregl.NavigationControl({visualizePitch:true}), 'top-left');
-xm.scrollZoom.setWheelZoomRate(1/300);
-const pop = new maplibregl.Popup({closeButton:false, closeOnClick:false, offset:12});
-let xready = false;
-xm.on('load', () => {
-  addData(xm, {val:true});
-  xm.addLayer({id:'selcase', type:'line', source:'segs', filter:['==',['get','idx'],-1], layout:{'line-join':'round'}, paint:{'line-color':'#ffffff','line-width':['interpolate',['linear'],['zoom'],4,8,10,16]}}, 'seg');
-  xm.addLayer({id:'hit', type:'line', source:'segs', paint:{'line-color':'#000','line-opacity':0,'line-width':22}});
-  xm.on('mousemove', 'hit', e => { xm.getCanvas().style.cursor = 'pointer'; const p = e.features[0].properties; pop.setLngLat(e.lngLat).setHTML(`${esc(LN[p.line])}: من كيلو ${n0(p.k0)} إلى ${n0(p.k1)}`).addTo(xm); });
-  xm.on('mouseleave', 'hit', () => { xm.getCanvas().style.cursor = ''; pop.remove(); });
-  xm.on('click', 'hit', e => select(+e.features[0].properties.idx));
-  xm.on('click', 'safe', e => select(+e.features[0].properties.idx));
-  xm.fitBounds([[37.9,22.3],[54.3,26.2]], {padding:24, duration:0});
-  xready = true; refresh(); select(segs.findIndex(o => o.p.line === 'EW' && o.p.prio === 1));
-});
-document.getElementById('classes').innerHTML = Object.entries(CL).map(([k, [t, c]]) => `<button class="chip" id="c-${k.replace(' ','')}" data-c="${k}" aria-pressed="true"><i style="background:${c}"></i>${t}</button>`).join('');
-function strip(line){
-  const el = document.getElementById('c' + line), ax = document.getElementById('a' + line);
-  const idx = segs.filter(o => o.p.line === line).sort((a, b) => a.p.k0 - b.p.k0).map(o => o.i);
-  el.innerHTML = idx.map(i => { const p = segs[i].p, lab = `من كيلو ${n0(p.k0)} إلى ${n0(p.k1)}، ${CL[p.cls][0]}`; return `<button data-i="${i}" style="--w:${p.k1 - p.k0};--c:${CL[p.cls][1]}" aria-label="${lab}" title="${lab}"></button>`; }).join('');
-  const max = Math.max(...idx.map(i => segs[i].p.k1)), step = line === 'EW' ? 200 : 100, ticks = [];
-  for (let k = 0; k <= max; k += step) ticks.push(k);
-  ax.innerHTML = ticks.reverse().map(k => `<span>${k}</span>`).join('');
-  el.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; select(+b.dataset.i, true); goTo(document.getElementById('explore')); });
+const SC = {}, OV = D.overview;
+{ // kingdom map: 1 unit = 100 km
+  const sc = q => q.map(s => ({ ...s, p: s.p.map(p => [p[0] / 100, p[1] / 100]) }));
+  const S = SC.ov = makeScene('ov', OV.W / 100, OV.H / 100, OV.ex / 1e5, { h: IM['overview_h.png'], i: IM['overview.jpg'] }, null, 1);
+  S.EW = ribbon(S, sc(OV.lines.EW), .0052, .05, .02); S.SH = ribbon(S, sc(OV.lines.SH), .0052, .05, .02);
 }
-strip('EW'); strip('SH');
-const visible = o => (st.line === 'all' || o.p.line === st.line) && st.cls.has(o.p.cls) && (!st.safe || o.p.safe);
-function refresh(){
-  if (xready) {
-    const vis = ['any', ...segs.filter(visible).map(o => ['==', ['get','idx'], o.i])];
-    xm.setPaintProperty('seg', 'line-color', ['case', vis, colorExpr, '#9aa2a9']);
-    xm.setPaintProperty('seg', 'line-opacity', ['case', vis, 1, 0.5]);
-    xm.setPaintProperty('glow', 'line-opacity', ['case', vis, 0.35, 0]);
-    const v = st.val && !st.safe && st.line !== 'SH' ? 1 : 0;
-    xm.setPaintProperty('val', 'circle-opacity', v); xm.setPaintProperty('val', 'circle-stroke-opacity', v);
-    xm.setPaintProperty('safe', 'circle-opacity', st.safe ? 1 : 0); xm.setPaintProperty('safe', 'circle-stroke-opacity', st.safe ? 1 : 0);
-    xm.setFilter('selcase', ['==', ['get','idx'], st.sel ?? -1]);
-  }
-  document.querySelectorAll('.cells button').forEach(b => { const i = +b.dataset.i; b.classList.toggle('off', !visible(segs[i])); b.classList.toggle('sel', i === st.sel); });
+for (const k of STN) { // stations: 1 unit = 1 km
+  const m = D.stations[k], S = SC[k] = makeScene(k, m.W, m.H, m.ex / 1000, { h: IM[k + '_h.png'], i: IM[k + '.jpg'] }, IM[k + '_d.png'], m.path || 1);
+  S.line = ribbon(S, m.segs, .0076, .06, .07); S.line.U.uC.value = 1;
 }
-function action(p){
-  if (p.safe) return "يصلح لمخيمات الصيانة ومخازن الطوارئ والتوسعات.";
-  if (p.cls === "Low") return "لا يحتاج إجراءً خاصاً غير التفتيش المعتاد.";
-  const a = {flood:"حماية العبور من النحر، والتأكد من عمق الدفن، وتفتيش بعد كل سيل كبير", sand:"مصدات رمال وإزالة دورية، ومراقبة سنوية لحركة الكثبان", terrain:"مراقبة ثبات المنحدرات وتصريف المياه", sabkha:"فحص طبقة الطلاء والحماية الكاثودية"};
-  if (p.cls === "Moderate") return "تفتيش دوري، ومتابعة " + drvAr(p.drv) + ".";
-  return p.drv.split('+').map(x => a[x]).filter(Boolean).join('، و') + ".";
-}
-function card(i){
-  const p = segs[i].p, [ct, cc] = CL[p.cls], rows = [];
-  rows.push(["الخطر الغالب", drvAr(p.drv)]);
-  rows.push(["نسبة الرمل", Math.round(p.sand * 100) + "%"]);
-  if (p.mob) rows.push(["الكثبان المتحركة", Math.round(p.mob * 100) + "% من البقع"]);
-  if (p.rate) rows.push(["سرعة الكثبان", n1(p.rate) + " م في السنة"]);
-  if (p.line === 'EW') rows.push(["أكبر حوض يعبره", n0(p.A) + " كم²"]);
-  rows.push(["أقصى انحدار", n1(p.slope) + " درجة"]);
-  if (p.sab >= 0.01) rows.push(["السبخات", Math.round(p.sab * 100) + "%"]);
-  rows.push(["قوة الرياح الناقلة للرمل", n0(p.dp)]);
-  rows.push(["ترتيبه على خطه", n0(p.prio) + " من " + (p.line === 'EW' ? 121 : 64)]);
-  const stab = p.stab >= 0.995 ? "ثابت في كل 1000 تجربة غيّرت حدود التصنيف" : `ثابت في ${Math.round(p.stab * 100)}% من 1000 تجربة غيّرت حدود التصنيف` + (p.stab < 0.6 ? "، فهو قطاع حدّي" : "");
-  const el = document.getElementById('card');
-  if (!RM && el.childElementCount && el.animate) el.animate([{opacity:0.15, filter:'blur(6px)', transform:'translateY(6px)'}, {opacity:1, filter:'blur(0)', transform:'none'}], {duration:420, easing:'cubic-bezier(0.23,1,0.32,1)'});
-  el.innerHTML = `<div class="where">${esc(LN[p.line])}، القطاع ${n0(p.id)}</div>
-    <h3>من كيلو ${n0(p.k0)} إلى ${n0(p.k1)}</h3>
-    <div class="pills"><span class="pill" style="background:${cc};color:${p.cls === 'Very High' ? '#fff' : '#1b1b1b'}">${ct}</span>${p.safe ? '<span class="pill" style="background:#6fd38a">قطاع آمن</span>' : ''}</div>
-    <dl class="kv">${rows.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
-    <div class="act"><b>الإجراء المقترح</b>${esc(action(p))}</div>
-    <div class="note">${esc(stab)}.${p.line === 'SH' ? ' السيول على هذا الخط منخفضة: فحصت أكبر 31 عبوراً بالصور وما فيها مجرى واضح.' : ''}</div>`;
-}
-const bboxOf = list => { let w = 180, s = 90, e = -180, n = -90; list.forEach(o => o.c.forEach(([x, y]) => { w = Math.min(w, x); e = Math.max(e, x); s = Math.min(s, y); n = Math.max(n, y); })); return [[w, s], [e, n]]; };
-function select(i, fly){
-  st.sel = i; card(i); refresh();
-  if (fly && xready) { const [[w, s], [e, n]] = bboxOf([segs[i]]); const cx = (w + e) / 2, cy = (s + n) / 2; xm.flyTo({center:[cx, cy], zoom:8.6, pitch:45, bearing:0, duration: RM ? 0 : 1800, essential:true}); }
-}
-document.getElementById('lines').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
-  st.line = b.dataset.l; document.querySelectorAll('#lines .chip').forEach(x => x.setAttribute('aria-pressed', x === b));
-  const list = segs.filter(o => st.line === 'all' || o.p.line === st.line); xm.fitBounds(bboxOf(list), {padding:30, pitch:0, bearing:0, duration: RM ? 0 : 1200}); refresh(); });
-document.getElementById('classes').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const k = b.dataset.c; st.cls.has(k) ? st.cls.delete(k) : st.cls.add(k); b.setAttribute('aria-pressed', st.cls.has(k)); refresh(); });
-document.getElementById('t-val').addEventListener('click', e => { st.val = !st.val; e.currentTarget.setAttribute('aria-pressed', st.val); refresh(); });
-document.getElementById('t-safe').addEventListener('click', e => { st.safe = !st.safe; e.currentTarget.setAttribute('aria-pressed', st.safe); refresh();
-  if (st.safe) { const sv = segs.filter(o => o.p.safe); xm.fitBounds(bboxOf(sv), {padding:40, pitch:0, bearing:0, duration: RM ? 0 : 1200}); select(sv.sort((a, b) => b.p.prio - a.p.prio)[0].i); } });
+streaks(SC.dahna, IM['dahna_d.png'], 149); streaks(SC.shaybah, IM['shaybah_d.png'], 178);
 
-// ---------- reveals (once, on view) ----------
-if (G){
-  const reveal = (sel, fn, th = 0.2) => document.querySelectorAll(sel).forEach(el => { const ob = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ob.disconnect(); fn(el); } }), {threshold: th}); ob.observe(el); });
-  reveal('.rv', h => gsap.from(split(h), {yPercent:110, duration:1.1, ease:'expo.out', stagger:0.05}));
-  reveal('.explore .sub,.strip .sub', p => gsap.from(p, {y:20, opacity:0, duration:1, ease:'expo.out', delay:0.15}));
-  reveal('.tools', t => gsap.from(t.querySelectorAll('.chip'), {y:18, opacity:0, duration:0.7, ease:'expo.out', stagger:0.035}));
-  reveal('#xmap', m => { gsap.from(m, {clipPath:'inset(8% 8% 8% 8% round 14px)', duration:1.4, ease:'expo.out', clearProps:'clipPath'}); gsap.from('#card', {x:-40, opacity:0, duration:1.1, ease:'expo.out', delay:0.15}); }, 0.1);
-  reveal('.cells', c => gsap.from(c.querySelectorAll('button'), {scaleY:0, transformOrigin:'bottom', duration:0.6, ease:'expo.out', stagger:0.006}), 0.5);
-  reveal('.steps', s2 => gsap.from(s2.children, {y:36, opacity:0, duration:1, ease:'expo.out', stagger:0.1}), 0.15);
-  reveal('.rules', r => gsap.from(r.querySelectorAll('tr'), {opacity:0, x:-24, duration:0.8, ease:'expo.out', stagger:0.06}), 0.15);
-  addEventListener('load', () => ScrollTrigger.refresh());
+// ---------------------------------------------------------------- labels
+const labels = [], esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+function label(sc, grp, html, x, z, cls = '', up = .1) { const e = document.createElement('div'); e.className = 'lab ' + cls; e.innerHTML = html; $('#labels').appendChild(e); labels.push({ e, sc, grp, v: new THREE.Vector3(x, SC[sc].at(x, z) + up, z) }); }
+OV.cities.forEach(c => label('ov', 'city', esc(c.n), c.p[0] / 100, c.p[1] / 100, 'city', .05));
+{ const p = OV.lines.SH[0].p[0]; label('ov', 'city', 'شيبة', p[0] / 100, p[1] / 100, 'city', .05); }
+for (const k of STN) D.stations[k].segs.forEach((s, i) => { if (i) label(k, 'km', 'كيلو ' + s.k0, s.p[0][0], s.p[0][1], '', .25); });
+{ const s = D.stations.valley.segs.find(s => s.k0 === 980), a = s.p[0], b = s.p[s.p.length - 1]; label('valley', 'big', '<b>أكبر وادٍ على المسار</b>', lerp(a[0], b[0], .23), lerp(a[1], b[1], .23), '', .45); }
+
+// ---------------------------------------------------------------- frames: camera [pos, target] + layer states
+const ovAt = (l, km) => { const s = OV.lines[l].find(s => km >= s.k0 && km < s.k1) || OV.lines[l].at(-1); return [s.p[0][0] / 100, s.p[0][1] / 100]; };
+const near = (l, km, h = 4.4, b = 3.6) => { const [x, z] = ovAt(l, km); return [x + .4, h, z + b - .7, x, 0, z - .9]; };
+const SKY = { night: ['#050c15', '#10263a'], cloud: ['#31475a', '#93a4b1'], gold: ['#a87b48', '#e6c99a'], burnt: ['#8f5530', '#dfae78'], blue: ['#0b2536', '#3b6a80'], dusk: ['#54443d', '#b59a84'], salt: ['#7c9094', '#d4d8cd'], green: ['#0c1f1a', '#2a4a3c'] };
+const Z = { scene: 'ov', sky: 'night', show: 1, cloud: 0, shift: 1, lift: 0, shade: .9, dim: 0, dusk: 0, night: 0, flow: 0, sand: 0, salt: 0, steep: 0, wind: 0, cls: 0, ew: 1, sh: 1, line: 1, lab: '' };
+const F = {
+  night:   { cam: [0, 21, 11, 0, 0, 0], show: 0, night: 1, shift: 0, shade: 0, ew: 0, sh: 0 },
+  title:   { cam: [0, 18, 9, 0, 0, 0], show: 0, cloud: 1, dusk: 1, sky: 'cloud', night: 1, shift: 0, shade: 0, ew: 0, sh: 0 },
+  ew:      { cam: [-1.2, 10.5, 8, -1.4, 0, -.3], lab: 'city', sh: 0 },
+  sh:      { cam: [5.4, 6.6, 6.2, 5.6, 0, -.2], lab: 'city' },
+  ask:     { cam: [0, 13, 7.5, .2, 0, -.2], dim: .2, lab: 'city' },
+  weights: { cam: [.6, 12, 6, .4, 0, -.4], dim: .3, cls: 1 },
+  sandT:   { cam: near('EW', 210), shift: 0, shade: 0, sky: 'night', cls: 1 },
+  dahna:   { scene: 'dahna', cam: [7.5, 5.2, 10.5, -.6, 0, -1.2], sky: 'gold', sand: .5, lab: 'km' },
+  drift:   { scene: 'dahna', cam: [-5.6, 2.5, 5.6, 1.6, .5, -1.6], sky: 'gold', sand: .75, wind: 1, dim: .12 },
+  seaT:    { cam: near('SH', 150), shift: 0, shade: 0, cls: 1 },
+  shaybah: { scene: 'shaybah', cam: [5.8, 3.1, 7.6, -1.5, .3, -1.4], sky: 'burnt', sand: .4, wind: .9, lab: 'km' },
+  valT:    { cam: near('EW', 980), shift: 0, shade: 0, cls: 1 },
+  valley:  { scene: 'valley', cam: [3.4, 8.2, 11, .4, 0, -1], sky: 'blue', flow: .35, lab: 'big' },
+  flow:    { scene: 'valley', cam: [6.6, 2.7, 6.2, -.8, .2, -1.4], sky: 'blue', flow: 1, dim: .5 },
+  slopeT:  { cam: near('EW', 1100), shift: 0, shade: 0, cls: 1 },
+  slope:   { scene: 'slope', cam: [-8.5, 5.6, 7.5, 1.5, 1.2, -1.2], sky: 'dusk', lab: 'km' },
+  steep:   { scene: 'slope', cam: [2.2, 11.5, 9.5, -.3, .6, -.6], sky: 'dusk', steep: 1, dim: .15 },
+  saltT:   { cam: near('SH', 430), shift: 0, shade: 0, cls: 1 },
+  sabkha:  { scene: 'sabkha', cam: [1.5, 9.5, 10.5, .2, 0, -.8], sky: 'salt', salt: .85, lab: 'km' },
+  final:   { cam: [.7, 13.5, 7.5, .7, 0, .1], cls: 1, shift: 0, shade: 0, lift: 1, lab: 'city' },
+  prio:    { cam: [-1.8, 9.6, 7, -1.6, 0, -.4], cls: 1, sh: 1, lab: 'city' },
+  trust:   { cam: [1.6, 11, 6, .8, 0, -.4], cls: 1, dim: .2 },
+  recs:    { cam: [0, 14, 7, 0, 0, 0], sky: 'green', cls: 1, dim: .65, shift: 0, shade: 0 },
+  end:     { cam: [0, 20, 10, 0, 0, 0], show: 0, cloud: .28, dusk: 1, night: 1, shift: 0, shade: 0 }
+};
+const secs = [...document.querySelectorAll('section')], KEYS = secs.map(s => ({ ...Z, ...F[s.dataset.k] }));
+secs.forEach(() => $('#prog').appendChild(document.createElement('i')));
+const NUM = ['show', 'cloud', 'shift', 'lift', 'shade', 'dim', 'dusk', 'night', 'flow', 'sand', 'salt', 'steep', 'wind', 'cls', 'ew', 'sh'];
+let mid = [], tops = [], vw = 1, vh = 1;
+function measure() {   // layout is read here only, never inside the frame loop
+  vw = innerWidth; vh = innerHeight; renderer.setSize(vw, vh, false); camera.aspect = vw / vh; camera.fov = vw < 700 ? 56 : 42; camera.updateProjectionMatrix();
+  { const w = $('.pin .wide'); w.style.setProperty('--ptop', Math.max(8, vh - w.offsetHeight - vh * .035) + 'px'); }
+  tops = secs.map(s => [s.offsetTop, s.offsetHeight]); mid = tops.map(([t, h], i) => vw <= 700 && !/(^| )(c|pin)( |$)/.test(secs[i].className) ? t + h - vh : t + h / 2 - vh / 2);   // on phones the text sits at the bottom of its section
 }
-addEventListener('claude:export', e => e.detail.setRows('#card', segs.map(o => ({"الخط":LN[o.p.line], "من كيلو":n0(o.p.k0), "إلى كيلو":n0(o.p.k1), "الدرجة":CL[o.p.cls][0], "الخطر الغالب":drvAr(o.p.drv), "الإجراء":action(o.p)}))));
+addEventListener('resize', measure); document.fonts?.ready.then(measure); measure();
+
+const dive = (c, k, up) => { const p = [lerp(c[3], c[0], k), Math.max(.5, c[1] * k + up), lerp(c[5], c[2], k)]; return [...p, c[3], c[4], c[5]]; };
+function stateAt(y) {
+  let i = 0; while (i < mid.length - 1 && y > mid[i + 1]) i++;
+  const a = KEYS[i], b = KEYS[Math.min(i + 1, KEYS.length - 1)];
+  const h = tops[i][1] / vh, g = tops[Math.min(i + 1, tops.length - 1)][1] / vh;             // taller sections hold longer
+  const span = mid[i + 1] - mid[i] || 1, ha = clamp((h - .55) * .36 * vh / span, .12, .42), hb = clamp((g - .55) * .36 * vh / span, .12, .42);
+  const t = b === a ? 0 : clamp((y - mid[i]) / span); let q = clamp((t - ha) / Math.max(.05, 1 - ha - hb)); if (RM) q = q < .5 ? 0 : 1;
+  const e = ss(q), o = { i: q < .5 ? i : Math.min(i + 1, KEYS.length - 1), swap: 0 };
+  for (const k of NUM) o[k] = lerp(a[k], b[k], e);
+  const s = q < .5 ? a : b; o.scene = s.scene; o.lab = Math.abs(q - .5) > .28 ? s.lab : '';
+  if (a.scene !== b.scene) {                                                                  // dive through cloud, change scene, come out above the next one
+    o.swap = ss(clamp(1 - Math.abs(q - .5) / .42)); const f = ss(q < .5 ? q * 2 : q * 2 - 1);
+    const A = a.cam, B = b.cam, aD = dive(A, .5, 0), bH = dive(B, 1.7, 5); o.cam = (q < .5 ? A : bH).map((v, j) => lerp(v, (q < .5 ? aD : B)[j], f));
+    for (const k of ['flow', 'sand', 'salt', 'steep', 'wind', 'cls', 'night', 'dim']) o[k] = s[k];
+  } else o.cam = a.cam.map((v, j) => lerp(v, b.cam[j], e));
+  if (pickAt) { if (secs[o.i].dataset.k !== 'final') clearPick(); else { o.cam = o.cam.map((v, j) => lerp(v, pickAt[j], ss(clamp(1 - Math.abs(y - mid[o.i]) / (vh * .62)) ** .35))); o.lab = 'pick'; } }
+  o.sky = [SKY[a.sky], SKY[b.sky], e];
+  return o;
+}
+let pickAt = null, clearPick = () => {};
+const part = (key, y) => { const j = secs.findIndex(s => s.dataset.k === key), [t, h] = tops[j]; return clamp((y + vh * .85 - t) / (h * .72)); };   // progress through a section
+
+// ---------------------------------------------------------------- frame loop
+const cP = new THREE.Vector3(), cT = new THREE.Vector3(), v = new THREE.Vector3(), c1 = new THREE.Color(), c2 = new THREE.Color(), top = new THREE.Color(), bot = new THREE.Color();
+const clouds = [...document.querySelectorAll('#clouds img')], CP = [[-34, -18, 1.1], [16, 22, 1.2], [-18, 40, 1], [22, -30, 1.15], [-6, 4, 1.35]];
+let slow = 0, cur = '', lift = 0, shift = 1, dot = -1, last = performance.now(), css = {};
+const put = (el, k, val, id) => { if (css[id] !== val) { css[id] = val; el.style[k] = val; } };
+const hexmix = (p, q, t, out) => out.lerpColors(c1.set(p), c2.set(q), t);
+function frame(now) {
+  requestAnimationFrame(frame);
+  const raw = now - last, dt = Math.min(.05, raw / 1000); last = now;
+  slow = raw > 30 && raw < 200 ? slow + 1 : Math.max(0, slow - .5); if (slow > 45 && renderer.getPixelRatio() > 1) { renderer.setPixelRatio(1); renderer.setSize(vw, vh, false); slow = -1e9; }   // weak graphics card: fewer pixels, same motion
+  if (!RM) T.value += dt;
+  const y = window.lenis ? lenis.scroll : scrollY, o = stateAt(y), S = SC[o.scene];
+  // camera: eases towards its frame; jumps only while the clouds cover the scene
+  const k = RM || cur !== o.scene ? 1 : 1 - Math.exp(-dt * (pickAt ? 2.6 : 6)); cur = o.scene;
+  v.fromArray(o.cam, 0); cP.lerp(v, k); v.fromArray(o.cam, 3); cT.lerp(v, k);
+  const back = vw < 700 ? (o.scene === 'ov' ? 1.5 : 1.12) : 1; camera.position.copy(cP).sub(cT).multiplyScalar(back).add(cT);
+  const floor = S.at(camera.position.x, camera.position.z) + (o.scene === 'ov' ? .3 : .5); if (camera.position.y < floor) camera.position.y = floor;
+  camera.lookAt(cT); shift = lerp(shift, o.shift, k); lift = lerp(lift, o.lift, k);
+  if (vw < 700) camera.setViewOffset(vw, vh, 0, vh * (.2 * shift + .2 * lift), vw, vh); else camera.setViewOffset(vw, vh, vw * .15 * shift, vh * .2 * lift, vw, vh);
+  // sky, fog, veil
+  const [sa, sb, e] = o.sky; hexmix(sa[0], sb[0], e, top); hexmix(sa[1], sb[1], e, bot); FOG.value.copy(bot);
+  put($sky, 'background', `linear-gradient(#${top.getHexString()},#${bot.getHexString()} 72%)`, 'sky');
+  const dist = camera.position.distanceTo(cT); FN.value = dist * 1.05; FF.value = dist * 2.7 + 3;
+  // layers
+  const U = S.U; U.uDim.value = o.dim; U.uNight.value = o.night; U.uFlow.value = o.flow; U.uSand.value = o.sand; U.uSalt.value = o.salt; U.uSteep.value = o.steep;
+  if (o.scene === 'ov') { const ids = secs[o.i].dataset.k;
+    S.EW.U.uP.value = o.ew * (ids === 'ew' || ids === 'title' ? part('ew', y) : 1); S.SH.U.uP.value = o.sh > 0 ? (ids === 'sh' || ids === 'ew' ? part('sh', y) : 1) : 0; S.EW.U.uC.value = S.SH.U.uC.value = o.cls; }
+  if (S.wind) { S.wind.U.uO.value = o.wind; if (o.wind > .01 && !RM) S.wind.step(dt); }
+  put($gl, 'opacity', o.show.toFixed(3), 'gl'); put($shade, 'opacity', (o.shade * (1 - o.swap)).toFixed(3), 'sh');
+  put($dusk, 'opacity', o.dusk.toFixed(3), 'dk');
+  put($veil, 'background', '#' + bot.getHexString(), 'vb'); put($veil, 'opacity', ss(clamp((o.swap - .45) / .5)).toFixed(3), 'vo');
+  const cv = Math.max(o.cloud, o.swap), sp = 1 - cv;
+  clouds.forEach((im, j) => { const [x, yy, s] = CP[j], d = j % 2 ? 1 : -1; put(im, 'opacity', Math.min(1, cv * 1.3).toFixed(3), 'co' + j); if (cv > .001) im.style.transform = `translate3d(${x + d * sp * 60}vw,${yy + sp * 14}vh,0) scale(${s * (1 + sp * .7)})`; });
+  if (o.show > .003) renderer.render(S.scene, camera);
+  // labels
+  for (const l of labels) { const on = l.sc === o.scene && l.grp === o.lab; if (on || l.on) v.copy(l.v).project(camera);
+    const vis = on && v.z < 1 && v.x > -.96 && v.x < (o.shift > .5 && vw > 700 ? .02 : .96) && Math.abs(v.y) < .92; if (vis !== l.on) { l.on = vis; l.e.classList.toggle('on', vis); }
+    if (vis) l.e.style.transform = `translate(${((v.x + 1) / 2 * vw).toFixed(1)}px,${((1 - v.y) / 2 * vh).toFixed(1)}px) translate(-50%,-100%)`; }
+  if (dot !== o.i) { dot = o.i; [...$('#prog').children].forEach((d, j) => d.classList.toggle('on', j === dot)); }
+}
+const $sky = $('#sky'), $gl = $('#gl'), $shade = $('#shade'), $veil = $('#veil'), $dusk = $('#dusk');
+for (const S of Object.values(SC)) renderer.compile(S.scene, camera);
+for (const S of Object.values(SC)) for (const t of [S.U.uBase.value, S.U.uData.value]) renderer.initTexture(t);   // upload now, so no hitch later
+
+// ---------------------------------------------------------------- the two bands of sectors
+const HZ = { flood: 'السيول', sand: 'الرمال', terrain: 'المنحدرات', sabkha: 'السبخات' }, LNN = { EW: 'شرق–غرب', SH: 'شيبة–بقيق' };
+const pickLab = (() => { const p = OV.lines.EW[20].p[0]; label('ov', 'pick', '', p[0] / 100, p[1] / 100, '', .12); return labels[labels.length - 1]; })();
+// sectors that also have their own 3D station further up the story
+const near3D = (l, a) => l === 'EW' ? (a >= 200 && a < 230 ? 'dahna' : a >= 970 && a < 1000 ? 'valley' : a >= 1090 && a < 1120 ? 'slope' : '') : (a >= 130 && a < 170 ? 'shaybah' : a >= 420 && a < 440 ? 'sabkha' : '');
+const cellsOff = () => document.querySelectorAll('.cells .on').forEach(e => e.classList.remove('on'));
+let chosen = null;
+clearPick = () => { pickAt = null; chosen = null; SC.ov.EW.U.uSel.value.set(-1, -1); SC.ov.SH.U.uSel.value.set(-1, -1); cellsOff(); $('#pick').textContent = HINT; $('#back').hidden = true; $('#go3d').hidden = true; };
+const HINT = 'اضغط أي قطاع وتطير الخريطة إلى مكانه.';
+function tell(l, j) {
+  const A = D.strip[l], s = A[j], hz = s[3].split('+').map(x => HZ[x]).filter(Boolean).join(' و'); cellsOff(); $('#b' + l).children[j].classList.add('on');
+  const txt = `${LNN[l]}، من كيلو ${s[0]} إلى ${n0(s[1]).replace(',', '')}: خطر ${CLN[s[2]]}${hz ? '، والغالب ' + hz : ''}${s[5] ? '، قطاع هادئ' : ''}. ترتيبه ${s[4]} من ${A.length}.`;
+  $('#pick').textContent = txt; $('#b' + l).setAttribute('aria-valuenow', j + 1); $('#b' + l).setAttribute('aria-valuetext', txt);
+}
+function fly(l, j) {
+  chosen = [l, j]; tell(l, j); const s = D.strip[l][j], q = OV.lines[l][j].p, a = q[0], b = q[q.length - 1], x = (a[0] + b[0]) / 200, z = (a[1] + b[1]) / 200;
+  pickAt = [x, 5, z + 3.4, x, 0, z]; SC.ov.EW.U.uSel.value.set(-1, -1); SC.ov.SH.U.uSel.value.set(-1, -1); SC.ov[l].U.uSel.value.fromArray(SC.ov[l].rng ? SC.ov[l].rng[j] : [-1, -1]);
+  pickLab.v.set(x, SC.ov.at(x, z) + .12, z); pickLab.e.innerHTML = `<b>من كيلو ${s[0]} إلى ${n0(s[1]).replace(',', '')}</b>`;
+  const k = near3D(l, s[0]), g = $('#go3d'); g.hidden = !k; g.dataset.to = k; $('#back').hidden = false;
+}
+function band(l) {
+  const box = $('#b' + l), A = D.strip[l]; box.innerHTML = A.map(s => `<i style="--w:${s[1] - s[0]};--c:${CLS[s[2]]}"></i>`).join('');
+  const by = e => { const r = box.getBoundingClientRect(), km = clamp((r.right - e.clientX) / r.width, 0, .9999) * A[A.length - 1][1]; return A.findIndex(s => km < s[1]); };   // km 0 is on the right
+  box.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') tell(l, by(e)); });
+  box.addEventListener('pointerleave', () => { if (chosen) tell(...chosen); else { cellsOff(); $('#pick').textContent = HINT; } });
+  box.addEventListener('click', e => fly(l, by(e)));
+  box.addEventListener('keydown', e => { const d = { ArrowLeft: 1, ArrowRight: -1 }[e.key]; if (d) { e.preventDefault(); fly(l, clamp((chosen && chosen[0] === l ? chosen[1] : -1) + d, 0, A.length - 1)); } });
+}
+band('EW'); band('SH'); $('#pick').textContent = HINT;
+$('#back').addEventListener('click', clearPick);
+$('#go3d').addEventListener('click', e => { const i = secs.findIndex(x => x.dataset.k === e.currentTarget.dataset.to); if (window.lenis) lenis.scrollTo(mid[i], { immediate: true }); else scrollTo(0, mid[i]); });
+
+measure(); cP.fromArray(KEYS[0].cam, 0); cT.fromArray(KEYS[0].cam, 3);
+requestAnimationFrame(frame);
+$('#lp').textContent = '100%'; $('#loader').style.opacity = 0; setTimeout(() => $('#loader').remove(), 950);
+window.__ready = true;
 }
 </script>
 </body>
